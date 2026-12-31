@@ -1,0 +1,2338 @@
+{
+ "title": "Tenzi za Rohoni",
+ "description": "Swahili hymn book (Tenzi za Rohoni) digitized for mobile app use.",
+ "language": "sw",
+ "totalHymns": 161,
+ "hymns": [
+  {
+   "number": 1,
+   "title": "Mwokozi Umeokoa",
+   "englishTitle": "Precious Saviour",
+   "reference": "S.S. 629",
+   "language": "sw",
+   "chorus": "Utukufu, Aleluya!\nSifa kwa Mwana Kondoo!\nDamu imenisafisha,\nUtukufu kwa Yesu!",
+   "verses": [
+    "Mwokozi umeokoa,\nNimekuwa wako Wewe\nDamu imenisafisha;\nSifa kwa Mwana Kondoo!",
+    "Nilijitahidi sana\nIla sikupata raha;\nBali kwa kumtegemea\nNilipata baraka.",
+    "Daima namwegemea\nDamu ikifanya kazi,\nNikioga kwa chemchemi\nItokayo Mwokozi.",
+    "Sasa nimewekwa wakfu;\nNitaishi kwako Wewe:\nFahari nashuhudia\nYa wokovu wa bure.",
+    "Nasimama kwake Yesu,\nAmeponya roho yangu;\nAmeniondoa dhambi,\nAnifanye mzima.",
+    "Nilikuwa kifungoni,\nNiliteswa na dhambi,\nNilifungwa minyororo\nYesu akanifungua.",
+    "Sifa, ameninunua!\nSifa, nguvu za wokovu!\nSifa, Bwana huhifadhi!\nSifa zake milele."
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Twamsifu Mungu",
+   "englishTitle": "We Praise Thee, O God",
+   "reference": "N.K. 27 C.S.S.H. 420 R.36",
+   "language": "sw",
+   "chorus": "Aleluya! Usifiwe; Aleluya! Amin.\nAleluya! Usifiwe, utubariki.",
+   "verses": [
+    "Twamsifu Mungu kwa Mwana wa Pendo,\nAliyetufia na kupaa juu.",
+    "Twamsifu Mungu kwa Roho Mtukufu,\nAmetufunulia Mwokozi wetu.",
+    "Twamsifu Mwana, aliyetufia,\nAliyetwaa dhambi akazifuta.",
+    "Twamsifu Mungu wa neema yote,\nAmetukomboa akatuongoza.",
+    "Tuamshe tena, tujaze na pendo,\nNa moyoni uwashe moto wa Roho."
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Hata Ndimi Elfu",
+   "englishTitle": "O For A Thousand Tongues To Sing",
+   "reference": "N.S. 520 C.H. 371* G.B. 16 R. 936",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Hata ndimi elfu elfu,\nHazitoshi kweli\nBwana Yesu kumsifu,\nKwa zake fadhili.",
+    "Yesu, jina liwezalo\nKufukuza hofu;\nLanifurahisha hilo,\nLanipa wokovu.",
+    "Jina hilo ni uzima;\nNi afya; amani;\nLaleta habari njema;\nTwalipiwa deni.",
+    "Yesu huvunja mapingu\nYa dhambi moyoni;\nMsamaha, tena nguvu,\nTwapata rohoni.",
+    "Kwa sauti yake vile\nWafu hufufuka\nWakafurahi milele,\nPasipo mashaka.",
+    "Ewe Yesu wangu Bwana\nUwezo nipewe,\nKuhubiri kote sana,\nWote wakujue."
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Jina La Yesu, Salamu!",
+   "englishTitle": "All Hail The Power Of Jesus' Name",
+   "reference": "N.S. 507 C.H. 66 S.S. 203 H.C. 562",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Jina la Yesu, salamu!\nLisujudieni,\nNinyi Mbinguni, hukumu\nNa enzi mpeni.",
+    "Enzi na apewe kwetu,\nWatetea dini;\nMkuzeni Bwana wenu,\nNa enzi mpeni.",
+    "Enyi mbegu ya rehema,\nNanyi msifuni;\nMmeponywa kwa neema,\nNa enzi mpeni.",
+    "Wenye dhambi kumbukeni\nYa Msalabani,\nKwa furaha msifuni,\nNa enzi mpeni.",
+    "Kila mtu duniani\nMsujudieni,\nKote-kote msifuni,\nNa enzi mpeni.",
+    "Sisi na wao pamoja\nTu mumo sifani,\nMilele sifa ni moja,\nNi \"Enzi mpeni.\""
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Jina Lake Yesu Tamu",
+   "englishTitle": "How Sweet The Name Of Jesus Sounds",
+   "reference": "N.S 336 C.H. 81 H.C. 318",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Jina lake Yesu tamu;\nTukilisikia\nHutupoza, tena hamu\nHutuondolea.",
+    "Roho iliyoumia\nKwalo hutibika,\nChakula, njaani pia;\nRaha, tukichoka.",
+    "Jina hili ni msingi,\nNgao, ngome, mwamba,\nKwa hili napata wingi\nKwangu ni akiba.",
+    "Yesu, Mchunga, Rafiki,\nMwalimu, Kuhani,\nMwanzo, Mwisho, Njia, Haki,\nUzima kifoni.",
+    "Moyo wangu hauwezi\nKukusifu kweli,\nIla sifa zangu hizi,\nBwana zikubali.",
+    "Na utakaponiita,\nKuja kwako Bwana,\nHuko kwako sitaacha\nKukusifu sana."
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Baba, Mwana, Roho",
+   "englishTitle": "Holy Holy Holy, Lord God Almighty",
+   "reference": "N.S. 1 C.H. 28 S.S. 22 R. 25",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Baba, Mwana, Roho, Mungu mwenye enzi,\nKila tukiamka tunakuabudu\nBaba, Mwana, Roho, Mungu wa mapenzi,\nEwe Utatu, tunakusifu.",
+    "Baba, Mwana, Roho, wakuaminio\nWanakutolea shukurani zao.\nWakusujudia malaika nao:\nWewe u mwanzo, nawe u mwisho.",
+    "Baba, Mwana, Roho, sisi tu gizani,\nUtukufu wako hauoni kosa;\nU Mtakatifu, nawe u mapenzi,\nU peke yako, mwenzio huna.",
+    "Baba, Mwana, Roho, Mungu mwenye enzi,\nUlivyoviumba vyote vyakusifu:\nBaba, Mwana, Roho, Mungu wa mapenzi,\nEwe Utatu, tunakusifu."
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Ni Tabibu Wa Karibu",
+   "englishTitle": "The Great Physician Now Is Near",
+   "reference": "N.S. 256 S.M.H. 182 S.S. 89 R. 291",
+   "language": "sw",
+   "chorus": "Imbeni, malaika,\nSifa za Yesu Bwana;\nPweke limetukuka\nJina lake Yesu.",
+   "verses": [
+    "Ni Tabibu wa karibu;\nTabibu wa ajabu;\nNa rehema za daima;\nNi dawa yake njema.",
+    "Hatufai kuwa hai,\nWala hatutumai,\nIla Yeye kweli ndiye\nAtupumzishaye.",
+    "Dhambi pia na hatia\nAmetuchukulia;\nTwenendeni na amani\nHata kwake Mbinguni.",
+    "Huliona tamu jina\nLa Yesu Kristo Bwana,\nYuna sifa mwenye kufa\nAsishindwe na kufa.",
+    "Kila mume asimame,\nSifa zake zivume;\nWanawake na washike\nKusifu jina lake.",
+    "Na vijana wote tena,\nWampendao sana\nWaje kwake wawe wake\nKwa utumishi wake."
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Taji Mvikeni",
+   "englishTitle": "Crown Him With Many Crowns",
+   "reference": "N.S. 185 C.H.141 G.B.2",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Taji mvikeni,\nTaji nyingi tena,\nKondoo mwake Kitini,\nBwana wa mabwana;\nNami tamsifu\nAlikufa kwangu,\nNi Mfalme mtukufu,\nMkuu wa Mbingu.",
+    "Taji mvikeni\nMwana wa bikira;\nAnazovaa kichwani\nAliteka nyara;\nShiloh wa wanabii,\nMchunga wa watu,\nShina na tanzu vya Yese,\nWa Bethilehemu.",
+    "Taji mvikeni\nBwana wa mapenzi;\nJeraha zake ni shani\nNi vito vya enzi,\nMbinguni hakuna\nHata malaika\nAwezaye kuziona\nPasipo kushangaa."
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Yesu Kwetu Ni Rafiki",
+   "englishTitle": "What A Friend We Have In Jesus",
+   "reference": "N.S. 239 C.H. 226 S.S. 319 R. 559",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Yesu kwetu ni Rafiki,\nHwambiwa haja pia;\nTukiomba kwa Babaye\nMaombi asikia;\nLakini twajikosesha\nTwajitweka vibaya;\nKwamba tulimwomba Mungu\nDua angesikia.",
+    "Una dhiki na maonjo?\nUna mashaka pia.\nHaifai kufa moyo,\nDua atasikia\nHakuna mwingine mwema\nWa kutuhurumia;\nAtujua tu dhaifu;\nMaombi asikia.",
+    "Je, hunayo hata nguvu,\nHuwezi kwendelea,\nUjapodharauliwa\nUjaporushwa pia.\nWatu wangekudharau,\nWapendao dunia,\nHukwambata mikononi,\nDua atasikia."
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Usinipite Mwokozi",
+   "englishTitle": "Pass Me Not!",
+   "reference": "N.K. 88 C.H. 353 S.S. 488 R. 280",
+   "language": "sw",
+   "chorus": "Yesu, Yesu,\nUnisikie;\nUnapozuru wengine,\nUsinipite.",
+   "verses": [
+    "Usinipite Mwokozi,\nUnisikie;\nUnapozuru wengine,\nUsinipite.",
+    "Kiti chako cha rehema,\nNakitazama;\nMagoti napiga pale,\nNisamehewe.",
+    "Sina ya kutegemea,\nIla Wewe tu;\nUso wako uwe kwangu;\nNakuabudu.",
+    "U Mfariji peke yako;\nSina Mbinguni,\nWala duniani pote,\nBwana mwingine."
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Nina Haja Nawe",
+   "englishTitle": "I Need Thee Every Hour",
+   "reference": "N.S. 316 C.H. 354 S.S. 577 R. 568",
+   "language": "sw",
+   "chorus": "Yesu, nakuhitaji\nVivyo kila saa!\nNiwezeshe, Mwokozi,\nNakujia.",
+   "verses": [
+    "Nina haja nawe\nKila saa;\nHawezi mwingine\nKunifaa.",
+    "Nina haja nawe;\nKaa nami,\nNa maonjo haya,\nHayaumi.",
+    "Nina haja nawe;\nKila hali,\nMaisha ni bure,\nUli mbali.",
+    "Nina haja nawe,\nNifundishe\nNa ahadi zako\nZifikishe.",
+    "Nina haja nawe;\nMweza yote,\nNi wako kabisa\nSiku zote."
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Ewe Roho Wa Mbinguni",
+   "englishTitle": "Spirit Divine Attend Our Prayers",
+   "reference": "N.S. 210 S.S. 562 R. 544",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Ewe Roho wa Mbinguni\nUje kwetu sasa.\nUfanye makazi yako\nNdani ya kanisa.",
+    "Ndiwe Mwanga, umulike\nTupate jikana;\nMengi kwetu yapunguka,\nTujalize, Bwana.",
+    "Ndiwe Moto, teketeza\nTaka zetu zote:\nMoyo na iwe sadaka\nYa Mwokozi, yote.",
+    "Ndiwe Umande, na kwako\nTutaburudika,\nNchi kavu itakuwa\nNi yenye baraka.",
+    "Roho wa Mbinguni uwe\nNasi hapa chini,\nMwili uufananishe\nNa Kichwa Mbinguni."
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Tafuta Daima Utakatifu",
+   "englishTitle": "Take Time To Be Holy",
+   "reference": "N.K. 28 L.S. 177 S.S. 608",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Tafuta daima utakatifu;\nFanya urafiki na Wakristo tu;\nNena siku zote na Bwana wako;\nBaraka uombe kwa kila jambo.",
+    "Tafuta daima utakatifu;\nUwe peke yako ukimwabudu;\nUkimwangalia Mwokozi wako,\nUtabadilishwa kama alivyo.",
+    "Tafuta daima utakatifu;\nKiongozi wako awe Yesu tu;\nKatika furaha au huzuni\nDumu kumfuata Yesu Mwokozi.",
+    "Tafuta daima utakatifu;\nUmtawaze Roho moyoni mwako\nAkikuongoza katika haki,\nHufanywa tayari kwa kazi yake."
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Yesu Kwa Imani",
+   "englishTitle": "My Faith Looks Up To Thee",
+   "reference": "N.S. 301 C.H. 389 S.S. 235 R. 580",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Yesu kwa imani,\nNakutumaini,\nPeke yako;\nNisikie sasa,\nNa kunitakasa,\nNi wako kabisa\nTangu leo.",
+    "Nipe nguvu pia\nZa kusaidia\nMoyo wangu;\nUlikufa Wewe,\nWokovu nipewe\nNakupenda Wewe,\nBwana wangu.",
+    "Hapa nazunguka\nKatika mashaka,\nNa matata;\nPalipo na giza\nUtaniongoza\nHivi nitaweza\nKufuata.",
+    "Takuwa mzima\nNivushe salama\nMautini;\nSina hofu kamwe\nUkiwapo nami\nNami nikwandame\nSiku zote."
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Cha Kutumaini Sina",
+   "englishTitle": "My Hope Is Built On Nothing Less",
+   "reference": "N.S. 288 C.H. 251 S.S. 902 R. 420",
+   "language": "sw",
+   "chorus": "Kwake Yesu nasimama,\nNdiye Mwamba: ni salama\nNdiye Mwamba: ni salama.",
+   "verses": [
+    "Cha kutumaini sina\nIla damu yake Bwana,\nSina wema wa kutosha\nDhambi zangu kuziosha;",
+    "Njia yangu iwe ndefu\nYeye hunipa wokovu;\nMawimbi yakinipiga\nNguvu zake ndiyo nanga.",
+    "Damu yake na sadaka\nNategemea daima,\nYote chini yakiisha\nMwokozi atanitosha.",
+    "Nikiitwa hukumuni,\nRohoni nina amani;\nNikivikwa haki yake\nSina hofu mbele zake."
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Kumtegemea Mwokozi",
+   "englishTitle": "'Tis So Sweet To Trust In Jesus",
+   "reference": "N.K. 65 L.S. 216 R. 426",
+   "language": "sw",
+   "chorus": "Yesu, Yesu namwamini,\nNimemwona thabiti;\nYesu, Yesu, yu thamani,\nAhadi zake kweli.",
+   "verses": [
+    "Kumtegemea Mwokozi,\nKwangu tamu kabisa;\nKukubali neno lake\nNina raha moyoni.",
+    "Kumtegemea Mwokozi,\nKwangu tamu kabisa,\nKuamini damu yake\nNimeoshwa kamili.",
+    "Kumtegemea Mwokozi,\nKwangu tamu kabisa;\nKwake daima napata\nUzima na amani.",
+    "Nafurahi kwa sababu\nNimekutegemea;\nYesu, Mpendwa na Rafiki\nUwe nami dawamu."
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Namwandama Bwana",
+   "englishTitle": "When We Walk With The Lord",
+   "reference": "N.K. 40 N.S. 385 L.S. 211 S.S. 642 R. 459",
+   "language": "sw",
+   "chorus": "Amini utii, njia pweke ni hii\nYa furaha kwa Yesu: amini ukatii.",
+   "verses": [
+    "Namwandama Bwana kwa alilonena,\nNjia yangu huning'azia;\nNikimridhisha atanidumisha\nTaamini nitii pia.",
+    "Giza sina kwangu wala hata wingu\nYeye mara huviondoa\nWoga, wasiwasi, sononeko, basi;\nHuamini nitii pia.",
+    "Sina mashaka, akawa mbali;\nMizigo yote aihimili;\nAnanituliza Imanweli,\nNyakati zote mimi husali.",
+    "Sina huzuni na mimi sidhii;\nSimwagi chozi, wala siguni;\nSikuti afa, ila Kitini\nDaima hunifikiri mimi.",
+    "Kila unyonge huusikia;\nKila ugonjwa kwake hupoa;\nYesu ni mwenye kuniokoa\nNyakati zote hunijalia."
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Akifa Yesu Nikafa Naye",
+   "englishTitle": "Dying With Jesus, By Death Reckoned Mine",
+   "reference": "N.S. 354 L.S. 192 S.S. 615",
+   "language": "sw",
+   "chorus": "Nyakati zote nimo pendoni,\nNyakati zote ni uzimani,\nHumtazama hata atokee,\nNyakati zote mimi ni wake.",
+   "verses": [
+    "Akifa Yesu nikafa naye,\nUzima upya huishi naye;\nHumtazama mpaka aje:\nNyakati zote ni wake Yeye.",
+    "Vita sipigi visivyo haki,\nNa Bwana wangu hapiganiki;\nBeramu yake haitwaliki,\nNapo po pote hila sitaki.\nYesu yuko mbele, Yesu yu nyuma\nYesu vivyo kando, walindwa vyema.",
+    "Adui Shetani, na nguvu zake,\nBwana ameshinda kwa kifo chake;\nWewe nguvu huna, huna kabisa,\nNdiwe mpungufu, mnyonge hasa.",
+    "Toka na mapema, mbele ya wote,\nOmba, bisha sana, maisha yote;\nVita vikaliko, macho ukae,\nJivike silaha, nawe sishindwe.",
+    "Bwana Yesu ndiye kwako Mchunga,\nNeno lake Bwana ndilo upanga;\nMbingu zitakwisha, na nchi pia,\nNeno lake Bwana laendelea."
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Ndiyo Dhamana, Yesu Wangu",
+   "englishTitle": "Blessed Assurance, Jesus Is Mine",
+   "reference": "N.S. 312 C.H. 398 S.S. 873 R. 417",
+   "language": "sw",
+   "chorus": "Habari njema, raha yangu\nYesu ndiye Mwokozi wangu,\nHabari njema, raha yangu\nYesu ndiye Mwokozi wangu.",
+   "verses": [
+    "Ndiyo dhamana, Yesu wangu;\nHunipa furaha za Mbingu;\nMrithi wa wokovu wake\nNimezawa kwa Roho yake.",
+    "Kumsalimu moyo wangu,\nMara namwona raha yangu;\nAnileta malaika,\nWananilinda, taokoka.",
+    "Sina kinyume; nashukuru,\nMchana kutwa huja kwangu;\nUsiku kucha kuna nuru;\nMwokozi wangu; ndimi huru.",
+    "Hali na mali, anitwaa!\nMara namwona anifaa,\nNami nangoja kwa subira;\nAkiniita, nije mara."
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Ninaye Rafiki Naye",
+   "englishTitle": "I've Found A Friend, Oh Such A Friend",
+   "reference": "N.S. 314 C.H. 276* S.S. 871",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Ninaye Rafiki naye\nAlinipenda mbele;\nKwa kamba za pendo zake\nNimefungwa milele;\nAukaza moyo wangu,\nUache mageule,\nMimi wake, Yeye wangu;\nNdimi naye milele.",
+    "Ninaye Rafiki ndiye\nAliyenifilia;\nAlimwaga damu yake\nKwa watu wote pia;\nSina kitu mimi tena,\nNikiwa navyo tele;\nPia vyote ni amana\nNdimi wake milele.",
+    "Ninaye Rafiki naye\nUwezo amepewa;\nAtanilinda mwenyewe,\nJuu tachukuliwa;\nNikitazama Mbinguni\nHupata nguvu tele;\nSasa natumika chini,\nKisha juu milele.",
+    "Ninaye Rafiki naye\nAnao moyo mwema;\nNi Mwalimu, Kiongozi,\nMlinzi wa daima;\nNi nani wa kunitenga\nNa Mpenzi wa mbele?\nKwake nimetia nanga,\nNdimi wake milele."
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Roho Yangu Hima",
+   "englishTitle": "Be Quick, My Soul, And Light Thy Lamp",
+   "reference": "N.S. 407 S.S. 87",
+   "language": "sw",
+   "chorus": "Yesu yuko mbele, Yesu yu nyuma\nYesu vivyo kando, walindwa vyema.",
+   "verses": [
+    "Roho yangu hima, na taa yako\nKaiwashe vyema, hapa si pako;\nNguvu zote pia za duniani\nHazitakudhuru ukiamini.",
+    "Adui Shetani, na nguvu zake,\nBwana ameshinda kwa kifo chake;\nWewe nguvu huna, huna kabisa,\nNdiwe mpunguafu, mnyonge hasa.",
+    "Toka na mapema, mbele ya wote,\nOmba, bisha sana, maisha yote;\nVita vikaliko, macho ukae,\nJivike silaha, nawe sishindwe.",
+    "Bwana Yesu ndiye kwako Mchunga,\nNeno lake Bwana ndilo upanga;\nMbingu zitakwisha, na nchi pia,\nNeno lake Bwana laendelea."
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Kale Nilitembea",
+   "englishTitle": null,
+   "reference": "C.H. 551* S.S. 477* R. 289*",
+   "language": "sw",
+   "chorus": "Usifiwe Msalaba!\nLisifiwe kaburi!\nLinalozidi yote,\nAsifiwe Mwokozi!",
+   "verses": [
+    "Kale nilitembea,\nNikilemewa dhambi\nNilikosa Msaada,\nKuniponya mateso.",
+    "Hata nilipofika,\nMahali pa Msalaba,\nPalinifaa sana,\nSitasahau kamwe.",
+    "Hicho ndicho chanzo,\nCha kufurahi kwangu.\nHapo ndipo mzigo,\nUliponituliwa.",
+    "Panapo Msalaba,\nKinatolewa cheti,\nCha kuingia Mbinguni,\nKisicho cha kanisa.",
+    "Yule bwana mjinga,\nLikwenda bila cheti,\nKitumai kwingia,\nKama walio nacho.",
+    "Lipofika langoni,\nAkaulizwa cheti\nCha kumwonyesha Bwana,\nAkakutwa hanacho.",
+    "Lituhuzunishalo,\nNi ninyi msio nacho,\nKuwa kama mjinga,\nKwa siku ya arusi!",
+    "Ubavuni mwa Yesu,\nMlitokea damu,\nChemchemi ya uzima,\nItakasayo roho.",
+    "Jitahidi wingie,\nDamuni mwa Mwokozi,\nUtafutiwa dhambi,\nToka rohoni mwako."
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Ni Salama Rohoni Mwangu",
+   "englishTitle": "When Peace Like A River",
+   "reference": "N.K. 34 C.H. 452 S.S. 901 R. 413",
+   "language": "sw",
+   "chorus": "Salama rohoni,\nNi salama rohoni mwangu.",
+   "verses": [
+    "Nionapo amani kama shwari,\nAma nionapo shida;\nKwa mambo yote umenijulisha\nNi salama rohoni mwangu.",
+    "Ingawa Shetani atanitesa,\nNitajipa moyo kwani\nKristo ameona unyonge wangu,\nAmekufa kwa roho yangu.",
+    "Dhambi zangu zote, wala si nusu,\nZimewekwa Msalabani;\nWala sichukui laana yake,\nNi salama rohoni mwangu.",
+    "Ee Bwana himiza siku ya kuja,\nPanda itakapolia;\nUtakaposhuka sitaogopa -\nNi salama rohoni mwangu."
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Mwokozi Moyoni Mwangu",
+   "englishTitle": "Since Jesus Came Into My Heart",
+   "reference": "S.M.H. 8 A.H. 378",
+   "language": "sw",
+   "chorus": "Amani moyoni mwangu,\nKwa Yesu, Mwokozi wangu;\nSina shaka kamwe,\nKwa sababu Yeye\nYu nami moyoni mwangu.",
+   "verses": [
+    "Tangu siku hiyo aliponijia,\nAkae moyoni mwangu,\nSina giza tena, ila mwanga pia\nKwa Yesu Mwokozi wangu.",
+    "Sina haja tena ya kutanga-tanga,\nNdiye Kiongozi wangu.\nDhambi zangu zote zimeondolewa\nNa Yesu, Mwanawe Mungu.",
+    "Matumaini yangu ni ya hakika,\nKatika Mwokozi wangu.\nHofu zangu na hamu zimeondoka,\nKwa kuwa ninaye Yesu.",
+    "Siogopi tena nikiitwa kufa,\nYu nami daima, Yesu\nMlango wa Mbinguni ni Yeye pia,\n\"Tapita humo kwa damu.\"",
+    "Nitaketi na Yeye huko milele,\nNisifu Mwokozi wangu.\nNina raha moyoni majira yote\nKwa Yesu, Mwanawe Mungu."
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Nimekombolewa Na Yesu",
+   "englishTitle": "Redeemed! How I Love To Proclaim It!",
+   "reference": "N.K. 68 S.M.H. 63",
+   "language": "sw",
+   "chorus": "Kombolewa!\nNakombolewa na damu;\nKombolewa!\nMimi mwana wake kweli.",
+   "verses": [
+    "Nimekombolewa na Yesu\nAliyenirehemia;\nKwa bei ya mauti yake\nNimekuwa mtoto wake.",
+    "Kukombolewa nafurahi,\nKupita lugha kutamka;\nKulionyesha pendo lake,\nNimekuwa mtoto wake.",
+    "Nitamwona uzuri wake,\nMfalme wangu wa ajabu;\nNa sasa najifurahisha\nKatika neema yake.",
+    "Najua taji imewekwa\nMbinguni tayari kwangu;\nMuda kitambo atakuja\nIli alipo, niwepo."
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Yesu Unipendaye",
+   "englishTitle": "Jesus, Lover Of My Soul",
+   "reference": "N.S. 297 N.K. 59 C.H. 375 S.S. 227",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Yesu unipendaye\nKwako nakimbilia,\nNi Wewe utoshaye\nMwovu akinijia;\nYafiche ubavuni\nMwako maisha yangu;\nNifikishe Mbinguni\nWokoe moyo wangu.",
+    "Ngome nyingine sina;\nNategemea kwako.\nUsinitupe Bwana,\nNipe neema yako,\nNinakuamania\nMwenye kuniwezesha;\nShari wanikingia,\nVitani wanitosha.",
+    "Nakutaka Mpaji\nVyote napata kwako;\nNiwapo muhitaji,\nUtanijazi vyako;\nNao waangukao\nWanyonge wape nguvu;\nPoza wauguao,\nUongoze vipofu.",
+    "Bwana umeniosha\nMoyo kwa damu yako;\nNeema ya kutosha\nYapatikana kwako;\nKwako Bwana naona\nKisima cha uzima;\nMwangu moyoni, Bwana,\nBubujika daima."
+   ]
+  },
+  {
+   "number": 27,
+   "title": "Mungu Ni Pendo",
+   "englishTitle": "God Is Love",
+   "reference": "C.S.S.H. 42 (GERMAN)",
+   "language": "sw",
+   "chorus": "Sikilizeni furaha yangu,\nMungu ni pendo, anipenda.",
+   "verses": [
+    "Mungu ni pendo, apenda watu;\nMungu ni pendo, anipenda.",
+    "Nalipotea katika dhambi,\nNikawa mtumwa wa Shetani.",
+    "Akaja Yesu kunikomboa,\nYeye kanipa kuwa huru.",
+    "Sababu hii namtumikia,\nNamsifu Yeye siku zote."
+   ]
+  },
+  {
+   "number": 28,
+   "title": "Anipenda Ni Kweli",
+   "englishTitle": "Jesus Loves Me, This I Know",
+   "reference": "N.S. 454 S.C. 70 S.S. 1155 R. 670",
+   "language": "sw",
+   "chorus": "Yesu anipenda,\nYesu anipenda,\nKweli anipenda,\nMungu amesema.",
+   "verses": [
+    "Anipenda ni kweli;\nMungu anena hili;\nSisi wake watoto;\nKutulinda si zito.",
+    "Kwa kupenda akafa\nNiokoke na kufa;\nAtazisafi taka\nSana ataniweka.",
+    "Anipenda kabisa;\nNiuguapo sasa\nAnitunza Mbinguni\nNiliyelala chini.",
+    "Kunipenda haachi,\nTu sote hapa chini\nBaada ya mashaka\nKwake tanipeleka."
+   ]
+  },
+  {
+   "number": 29,
+   "title": "Baba Yetu Aliye Mbinguni",
+   "englishTitle": "I Am So Glad That Our Father In Heaven",
+   "reference": "N.S. 234 L.S. 85 S.S. 38 R. 671",
+   "language": "sw",
+   "chorus": "Anipenda Mwokozi Yesu,\nAnipenda, anipenda;\nAnipenda Mwokozi Yesu,\nAnipenda mimi.",
+   "verses": [
+    "Baba yetu aliye Mbinguni\nAmenifurahisha yakini\nKuniambia mwake Chuoni\nYa kuwa nami Yesu pendoni.",
+    "Nimuachapo kutanga mbali\nYeye yu vivyo, hupenda kweli,\nHunirejeza kwake moyoni;\nKweli yu nami Yesu pendoni.",
+    "Anipenda! Nami nampenda;\nKwa wokovu alionitenda;\nAkanifia Msalabani\nKwa kuwa nami Yesu pendoni.",
+    "Haya kujua yanipa raha;\nKumuamini kuna furaha;\nHumfukuza mara Shetani,\nKwona yu nami Yesu pendoni.",
+    "Sifa ni nyingi asifiwazo,\nMoja ni sana katika hizo,\nWala siachi, hata Mbinguni,\nKwimba, \"Yu nami Yesu pendoni\"."
+   ]
+  },
+  {
+   "number": 30,
+   "title": "Nilikuwa Kondoo Aliyepotea",
+   "englishTitle": "I Was A Wandering Sheep",
+   "reference": "N.S. 111 C.H. 529 S.S. 484",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Nilikuwa kondoo aliyepotea,\nSikupenda zizi kamwe, ila kutembea\nNilikuwa mwana asiyesikia,\nSikupenda Baba yangu wala kutulia.",
+    "Na Mchunga Mwema alinitafuta,\nBaba kwa mapenzi ndiye aliyenivuta;\nKaribu ya kufa kwa kiu na kwa njaa,\nWaliniona mnyonge, waliniokoa.",
+    "Yesu ni Mchunga, mwenziwe hapana,\nAliosha taka zangu, dhambi nyingi sana\nKwa vidonda vyangu alitia dawa,\nNdiye aliyenipata, na kwake nalindwa.",
+    "Nilikuwa kondoo aliyepotea,\nSasa nampenda Baba, na Mchunga pia;\nKwanza nilitanga na kukosa sana,\nHivi nyumbani mwa Baba sipotei tena."
+   ]
+  },
+  {
+   "number": 31,
+   "title": "Msingi Imara",
+   "englishTitle": "How Firm A Foundation, Ye Saints Of The Lord",
+   "reference": "N.S. 227 L.S. 101 S.S. 526 R. 41",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Msingi imara, enyi wa kweli,\nUmekwisha pigwa kwa neno hili;\nAongeze lipi? Mnayo pia\nKwa Yesu mliomkimbilia.",
+    "Wambiwapo vuka maji ya giza,\nMito ya mashaka taipunguza;\nTakuwapo nawe, nikuwezeshe,\nIpate kufaa, isikutishe!",
+    "Utakapopishwa ndani ya moto\nNguvu nitakupa, upate pato;\nHuteketezwi, ila taka zako,\nNa zitasalia dahabu zako.",
+    "Hata zije mvi, walio wangu\nHawaoni kwisha mapenzi yangu;\nNazo zitakapowenea, ndipo\nMabegani mwangu niwatwekapo.",
+    "Na mtu aliyenitegemea\nKamwe kwa adui sitamtia;\nNguvu za Jehanum zijapotisha,\nMtu wangu kamwe sitamuacha."
+   ]
+  },
+  {
+   "number": 32,
+   "title": "Yesu Awakubali Wakosa",
+   "englishTitle": "Sinners, Jesus Will Receive",
+   "reference": "N.S. 124 L.S. 146 S.S. 390",
+   "language": "sw",
+   "chorus": "Tangazeni kwa bidii,\n\"Akubali wakosa!\"\nLiwe neno dhahiri,\n\"Akubali wakosa!\"",
+   "verses": [
+    "Yesu awakubali,\nWakosa, wahalifu,\nWambieni wa mbali\nHabari ya wokovu.",
+    "Awakubali Bwana\nNeno lake amini,\nWatu kila aina,\nWaje kwake tengoni.",
+    "Mimi ni safi moyo\nNa mbele ya sheria,\nAliyesafi roho\nKwake ilitimia.",
+    "Akubali wakosa;\nNami anikubali;\nAlivyonitakasa\nMbinguni niwasili."
+   ]
+  },
+  {
+   "number": 33,
+   "title": "Dhambi Ikikulemea",
+   "englishTitle": "Come, Every Soul By Sin Oppressed",
+   "reference": "N.S. 126 C.H. 563 S.S. 392 R. 196",
+   "language": "sw",
+   "chorus": "Tegemea, tegemea,\nakwita sasa.\nNi Mwokozi, ni Mwokozi;\namini sasa.",
+   "verses": [
+    "Dhambi ikikulemea,\nKwa Bwana rehema;\nHivi sasa tegemea\nNeno la salama.",
+    "Yesu amemwaga damu\nYa nyingi baraka;\nNawe sasa oga mumu\nZioshwamo taka.",
+    "Ni njia Yeye hakika\nHwongoza rahani;\nUsikawe kumshika,\nUwe barakani.",
+    "Karibu nawe wingie\nMwetu safarini,\nTwende tukamwamkie,\nMilele Mbinguni."
+   ]
+  },
+  {
+   "number": 34,
+   "title": "Njoni! Njoni! Wenye Dhambi",
+   "englishTitle": "Come, Ye Sinners, Poor And Wretched",
+   "reference": "N.S. 109 C.H. 64 S.S. 376 R. 131",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Njoni! Njoni! Wenye dhambi,\nNjoni, msikawie;\nYesu anawangojea\nNdiye awapendaye;\nAjuaye awezaye\nKuwaponya ni Yeye.",
+    "Ewe muhitaji uje;\nAnakukaribisha;\nImani, kweli, na toba,\nNeema ya kutosha,\nJua sana, kwake Bwana\nBure utayapata.",
+    "Njoni, mliolemewa\nNa dhambi ya Adamu;\nMkingoja kujiponya\nMtapotea mumu;\nSi wa haki, ni wakosa\nWaoshwao kwa damu.",
+    "Ikamtokea dhiki,\nMle Gethisemani;\nKisha alipoangikwa\nAkalia Mtini:\n\"Imekwisha\", alitosha\nDhabihu ya thamani.",
+    "Kristo aliye Mbinguni\nHutuombea huko;\nBasi mtumai Yeye;\nKamwe mwingine hako\nYesu pweke, Yesu pweke,\nNdiye Mwokozi wako.",
+    "Wamsifu-sifu sana\nMbinguni malaika;\nWachanganya nyimbo zao\nNa waliookoka:\nAleluya wataimba\nWaliooshwa taka."
+   ]
+  },
+  {
+   "number": 35,
+   "title": "Twende Kwake",
+   "englishTitle": "Come To Jesus Just Now",
+   "reference": "N.S. 492 R. 105",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Twende kwake, twende kwake, kwake Yesu sasa,\nSasa twende kwake, kwake Yesu sasa!",
+    "Akwokoe, akwokoe, Bwana Yesu sasa!\nSasa akwokoe, Bwana Yesu, sasa!",
+    "Msadiki, msadiki, Bwana Yesu sasa,\nSasa msaidiki, Bwana Yesu sasa!",
+    "Anaweza, anaweza, Bwana Yesu sasa,\nSasa anaweza, Bwana Yesu sasa!",
+    "Anapenda, anapenda, Bwana Yesu, sasa,\nSasa anapenda, Bwana Yesu sasa!",
+    "Njoo hima, njoo hima, kwake Yesu sasa,\nSasa njoo hima, kwake Yesu, sasa!"
+   ]
+  },
+  {
+   "number": 36,
+   "title": "Anisikiaye Aliye Yote",
+   "englishTitle": "Whosoever Will",
+   "reference": "N.S. 125 L.S. 140 S.S. 389",
+   "language": "sw",
+   "chorus": "Ni \"Atakaye\", ni \"Atakaye\",\nPwani hata bara, na litangae;\nNi Baba Mpenzi alinganaye\nAtakaye na aje.",
+   "verses": [
+    "Anisikiaye, aliye yote;\nSasa litangae, wajue wote,\nDuniani kote neno wapate,\nAtakaye na aje!",
+    "Anijiliaye, Yesu asema,\nAsikawe, aje hima mapema;\nNdimi Njia, Kweli, ndimi Uzima;\nAtakaye na aje!",
+    "Atakaye aje, ndiyo ahadi;\nAtakaye hiyo, haitarudi!\nAtakaye lake, ni la abadi!\nAtakaye na aje."
+   ]
+  },
+  {
+   "number": 37,
+   "title": "Waitwa, Mwovu, Na Bwana",
+   "englishTitle": "Beulah Land",
+   "reference": "N.S. 151 L.S. 196* S.S. 944",
+   "language": "sw",
+   "chorus": "Unaitwa! Itika tu!\nUmwendee Bwana Yesu!\nSifiche makosa yako,\nUungame dhambi zako!\nKristo tu umuamini,\nNdiyo njia ya Mbinguni.",
+   "verses": [
+    "Waitwa, mwovu, na Bwana\nUmwendee hima sana,\nUsafiwe dhambi zako,\nHumwoni ni Mwema wako?",
+    "Alilipa damu yake\nIli kukukweza kwake;\nAlikufa yeye Bwana\nMimi nawe tuwe wema.",
+    "Ukifanywa kuwa mwema\nMwishoni utasimama,\nUtaingia rahani\nNa wapenzi wa zamani.",
+    "Ni mwanga tu, nchi ile;\nUovu hauko kule\nKwamba wataka ufike\nSharti huku uosheke."
+   ]
+  },
+  {
+   "number": 38,
+   "title": "Twende Kwa Yesu",
+   "englishTitle": "Come To The Saviour, Make No Delay",
+   "reference": "N.S. 148 L.S.I. 184 S.S. 1165 R. 123",
+   "language": "sw",
+   "chorus": "Na furaha tutaiona,\nMioyo ikitakata sana,\nKwako, Mwokozi, kuonana,\nNa milele kukaa.",
+   "verses": [
+    "Twende kwa Yesu mimi nawe,\nNjia atwonya tuijue\nImo Chuoni; na Mwenyewe,\nHapa asema, Njoo!",
+    "\"Wana na waje\", atwambia,\nFurahini mkisikia;\nNdiye mfalme wetu pia,\nNa tumtii, Njoo.",
+    "Wangojeani? Leo yupo;\nSikiza sana asemapo;\nHuruma zake zikwitapo,\nEwe kijana, Njoo.",
+    "Uzima uko kwa Bwana\nTwae uzima hasa\nBure utapatikana,\nWokovu twae sasa!\nNjoo hima, njoo hima,\nTwae utakatifu."
+   ]
+  },
+  {
+   "number": 39,
+   "title": "Mwenye Dhambi Huna Raha",
+   "englishTitle": "Come, Ye Sinners, Poor And Wretched",
+   "reference": "N.S. 137 C.H. 562 S.S. 376 R. 131",
+   "language": "sw",
+   "chorus": "Hofu ya kifo hapana\nKwake ukiamini.\nNjoo hima, njoo hima,\nUtapata amani.",
+   "verses": [
+    "Mwenye dhambi huna raha,\nSikiza nakusihi,\nUtapata msamaha\nKwake Yesu Mwokozi!\nNjoo hima, njoo hima,\nNaye atafurahi.",
+    "Yesu anakwita sana\nNaye yuko Mbinguni;\nHatakwita siku zote,\nNi ya sasa nafasi.\nLete na uchafu wote,\nKukawa haipasi.\nNjoo hima, njoo hima,\nNi wokovu halisi.",
+    "Hatakwita siku zote;\nNi ya sasa nafasi.\nLete na uchafu wote,\nKukawa haipasi.\nNjoo hima, njoo hima,\nNi wokovu halisi."
+   ]
+  },
+  {
+   "number": 40,
+   "title": "Nasikia Kuitwa",
+   "englishTitle": "I Hear Thy Welcome Voice",
+   "reference": "N.S. 252 C.H. 555 S.S. 475 R. 269",
+   "language": "sw",
+   "chorus": "Nimesongea\nMtini pako,\nUnisafi kwa damu\nya kwangikwa kwako.",
+   "verses": [
+    "Nasikia kwitwa\nNa sauti yako\nNikasafiwe kwa damu\nYa kwangikwa kwako.",
+    "Ni mnyonge kweli,\nUmenipa nguvu,\nUlivyonisafi taka,\nNi utimilivu.",
+    "Yesu hunijuvya;\nMapenzi, imani,\nTumai, amani, radhi,\nHapa na Mbinguni.",
+    "Huipa imara,\nKazi yake, ndani:\nHuongezeka neema,\nAshindwe Shetani.",
+    "Huishuhudia\nMyoyo ya imani\nYa kuzipata ahadi,\nWakimuamini.",
+    "Napata wokovu,\nWema na neema;\nKwako Bwana nina nguvu\nNa haki daima."
+   ]
+  },
+  {
+   "number": 41,
+   "title": "Yesu Aliniita, \"Njoo\"",
+   "englishTitle": "I Heard The Voice Of Jesus Say",
+   "reference": "N.S. 295 C.H. 382 R. 174",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Yesu aliniita, \"Njoo,\nRaha iko kwangu,\nKichwa chako ukilaze\nKifuani mwangu.\"\nNilikwenda kwake mara,\nSana nilichoka;\nNikapata kwake raha,\nNa furaha tena.",
+    "Yesu aliniita, \"Njoo,\nKwangu kuna maji,\nMaji ya uzima, bure,\nUnywe uwe hai.\"\nNilikwenda kwake mara\nNa maji nikanywa:\nNaishi kwake, na kiu\nKamwe sina tena.",
+    "Yesu aliniita, \"Njoo,\nDunia ni giza,\nUkinitamaza nuru\nTakung'arizia.\"\nNilikwenda kwake mara\nYeye jua langu,\nNi kila wakati mwanga\nSafarini mwangu."
+   ]
+  },
+  {
+   "number": 42,
+   "title": "Kivulini Mwa Yesu",
+   "englishTitle": "In The Shadow Of His Wings",
+   "reference": "N.S. 245 S.S. 644",
+   "language": "sw",
+   "chorus": "Kivulini mwa Yesu kuna kituo;\nKivulini mwa Yesu kuna kituo;\nRaha tu, mle; amani tupu,\nFuraha tele; kivulini mwa Yesu\nRaha tu, mle; amani tupu,\nFuraha tele; kivulini mwa Yesu.",
+   "verses": [
+    "Kivulini mwa Yesu kuna kituo:\nKituo mbali na hamu kituo kilicho tamu.",
+    "Kivulini mwa Yesu nina amani\nIliyopita fahamu, tena itakayodumu.",
+    "Kivulini mwa Yesu nina furaha;\nFuraha yenye fahari, ya kueneza habari."
+   ]
+  },
+  {
+   "number": 43,
+   "title": "Yesu Akwita",
+   "englishTitle": "Jesus Is Tenderly Calling Today",
+   "reference": "N.S. 131 L.S.I. 195 S.S. 396 R. 133",
+   "language": "sw",
+   "chorus": "Hwita leo, hwita leo.\nYesu akwita kwa pole akwita leo.",
+   "verses": [
+    "Yesu akwita, chanena Chuo:\nUje leo, uje leo;\nKwani kusita? Akwita, Njoo;\nUnatanga upeo.",
+    "Waliochoka, wapumzike,\nHwitwa leo, hwitwa leo:\nWenye mizigo, wakamtweke,\nWapate mapumuo.",
+    "Anakungoja, uliye yote,\nUje leo, uje leo;\nUliyekosa usijifiche:\nWoshwe, uvikwe nguo.",
+    "Yesu asihi wakawiao,\nWaje leo, waje leo.\nWatafurahi waaminio;\nUsije kwani? Njoo."
+   ]
+  },
+  {
+   "number": 44,
+   "title": "Kukawa Na Giza Dunia Yote",
+   "englishTitle": "The Whole World Was Lost In The Darkness Of Sin",
+   "reference": "N.S. 123 C.H. 534 S.S. 417 R. 157",
+   "language": "sw",
+   "chorus": "Jua, Yesu hana mwenziwe!\nNalipofuka kama wewe:\nNakwombea umwone nawe,\nNi Mwanga wa ulimwengu.",
+   "verses": [
+    "Kukawa na giza dunia yote,\nNi Mwanga wa ulimwengu,\nIkaisha ulipokuja yote,\nNi Mwanga wa ulimwengu.",
+    "Hatuna giza tudumuo mwake,\nNi Mwanga wa ulimwengu;\nTumwandamiapo nyayoni mwake\nNi Mwanga wa ulimwengu.",
+    "Enyi wa gizani wenye kutanga!\nNi Mwanga wa ulimwengu,\nKaulekeeni, mpate lenga;\nNi Mwanga wa ulimwengu.",
+    "Tutamwona Mwokozi juu ya mbingu\nNi Mwanga wa ulimwengu:\nNi Nuru za mbingu Kondoo wa Mungu\nNi Mwanga wa ulimwengu."
+   ]
+  },
+  {
+   "number": 45,
+   "title": "Mtazame Huyo! Aliyeangikwa Juu",
+   "englishTitle": "There Is Life For A Look At The Crucified One",
+   "reference": "N.S. 136 S.S. 123 R. 169",
+   "language": "sw",
+   "chorus": "Tazama! Tazama! Tazama uishi!\nMtazame huyo aliyeangikwa juu\nHivi sasa upate ishi.",
+   "verses": [
+    "Mtazame Huyo! Aliyeangikwa juu\nHivi sasa upate ishi.\nMwenye-dhambi dhaifu, mtazame tu\nWala usifanye tashwishi.",
+    "Kama Mwana Kondoo hakuondoa dhambi,\nNa makosa yako maovu!\nKama deni zetu zote hakulipa\nMbona imemwagika damu?",
+    "Si kutubu na sala ikomboayo\nIla damu ndiyo salama;\nNa aliyeimwaga aweza, sasa,\nDhambi zako kukufutia.",
+    "Usiwe na shaka, Mungu amesema,\nHakuna alilolisaza;\nHapo alipokuja alitimiza\nKazi zote alizoanza.",
+    "Basi twae uzima kwa kufurahi\nUpokee kwa Bwana, sasa;\nUjijue hakika kwake kuishi\nYesu aishiye kabisa."
+   ]
+  },
+  {
+   "number": 46,
+   "title": "Twae Wangu Uzima",
+   "englishTitle": "Take My Life, And Let It Be",
+   "reference": "N.S. 377 L.S. 254 S.S. 616 R. 587",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Twae wangu uzima,\nSadaka ya daima;\nTwae saa na siku\nZikutukuze huku.",
+    "Twae mikono nayo\nIfanye upendavyo,\nTwae yangu miguu\nKwa wongozi wako tu.",
+    "Twae sauti yangu,\nNiimbe kwa Mungu tu;\nItwae na midomo,\nIjae neno lako.",
+    "Twae dhahabu pia,\nNa yote ya dunia;\nTwae yangu hekima,\nUpendavyo tumia.",
+    "Nia itwae, Mungu,\nHaitakuwa yangu;\nTwae moyo; ni wako,\nUwe makazi yako.",
+    "Twae mapenzi yangu,\nSifa za moyo wangu;\nTwae kabisa nafsi\nNiwe wako halisi."
+   ]
+  },
+  {
+   "number": 47,
+   "title": "Ni Wako Wewe",
+   "englishTitle": "I Am Thine, O Lord, I Have Heard Thy Voice",
+   "reference": "N.S. 258 C.H. 406 S.S 607 R.561",
+   "language": "sw",
+   "chorus": "Bwana vuta, vuta, nije nisongee,\nSana, kwako Mtini.\nBwana vuta, vuta, nije nisongee,\nPa damu ya thamani.",
+   "verses": [
+    "Ni wako Wewe, nimekujua,\nNa umeniambia;\nLakini Bwana, nataka kwako\nNizidi kusongea.",
+    "Niweke sasa nikatumike\nKwa nguvu za neema;\nUyapendayo nami nipende\nNizidi kukwandama.",
+    "Nina furaha tele kila saa\nNizungumzayo kwako,\nNikuombapo nami napata\nKujua nia yako.",
+    "Mapenzi yako hayapimiki,\nIla ng'ambo ya liko.\nAnasa pia sitazijua,\nBila kufika kwako."
+   ]
+  },
+  {
+   "number": 48,
+   "title": "Naweka Dhambi Zangu",
+   "englishTitle": "I Lay My Sins On Jesus",
+   "reference": "N.S. 107 C.H. 254 H.C. 96 R. 281",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Naweka dhambi zangu\nJuu yake Bwana\nKuziondoa, kwangu\nHulemea sana;\nNa uaili wangu\nAmeuondoa;\nDawa yangu ni damu,\nKwa hiyo napoa.",
+    "Na uhitaji wangu\nNitamjuvisha,\nKwa upungufu wangu\nYeye anatosha;\nMajonzi yangu yote\nNa mizigo yangu,\nAtachukua vyote\nYesu Bwana wangu.",
+    "Na roho yangu nayo\nImechoka sana;\nNamletea hiyo\nIlindwe na Bwana;\nNi jema jina lake,\nNalo lapendeza,\nImanweli na kwake\nTutalitukuza.",
+    "Natamani daima\nNiwe kama Bwana,\nMpole, tena mwema,\nWa mapenzi sana;\nZaidi natamani\nKwenda kwake juu,\nNikaone mbinguni\nEnzi yake kuu."
+   ]
+  },
+  {
+   "number": 49,
+   "title": "Nitwae Hivi Nilivyo",
+   "englishTitle": "Just As I Am Without One Plea",
+   "reference": "N.S. 101 C.H. 566 S.S. 473 R. 292",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Nitwae hivi nilivyo,\nUmemwaga damu yako,\nNawe ulivyoniita,\nBwana Yesu, naja, naja.",
+    "Hivi nilivyo; si langu\nKujiosha roho yangu;\nNisamehe dhambi zangu,\nBwana Yesu, naja, naja.",
+    "Hivi nilivyo; sioni\nKamwe furaha moyoni;\nDaima ni mashakani,\nBwana Yesu, naja, naja.",
+    "Hivi nilivyo kipofu,\nMaskini na mpungufu;\nWewe u mtimilifu;\nBwana Yesu, naja, naja.",
+    "Nawe hivi utanitwaa;\nNisithubutu kukawa,\nNa wewe hutanikataa,\nBwana Yesu, naja, naja.",
+    "Hivi nilivyo; mapenzi\nYamenipa njia wazi;\nHali na mali sisazi,\nBwana Yesu, naja, naja."
+   ]
+  },
+  {
+   "number": 50,
+   "title": "Yesu Nakupenda, U Mali Yangu",
+   "englishTitle": "My Jesus, I Love Thee, I Know Thou Art Mine",
+   "reference": "N.S. 240 C.H. 79 S.S. 659",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Yesu nakupenda, U mali yangu,\nAnasa za dhambi sitaki kwangu;\nNa Mwokozi aliyeniokoa,\nSasa nakupenda, kuzidi pia.",
+    "Moyo umejaa mapenzi tele\nKwa vile ulivyonipenda mbele,\nUhai wako ukanitolea\nSasa nakupenda, kuzidi pia.",
+    "Ulipoangikwa Msalabani\nTusamehewe tulio dhambini;\nTaji ya miiba uliyoivaa\nSasa nakupenda, kuzidi pia.",
+    "Niwapo hai, niwapo maiti,\nKupendana nawe kamwe siachi;\nHari za kifo zikinienea\nSasa nakupenda, kuzidi pia.",
+    "Mawanda mazuri na masikani\nNiyatazamapo huko Mbinguni,\nTasema na taji nitakayovaa\nSasa nakupenda, kuzidi pia."
+   ]
+  },
+  {
+   "number": 51,
+   "title": "Mungu Twatoa Shukurani",
+   "englishTitle": "Father, We Thank Thee",
+   "reference": "N.S. 51",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mungu twatoa shukurani,\nKwa kutulinda usikuni,\nNa kutuangalia mchana,\nKutuongoza kila mara."
+   ]
+  },
+  {
+   "number": 52,
+   "title": "Yote Namtolea Yesu",
+   "englishTitle": "All To Jesus I Surrender",
+   "reference": "N.K. 25 L.S. 248 S.S. 601 R. 581",
+   "language": "sw",
+   "chorus": "Yote kwa Yesu,\nYote kwa Yesu,\nYote kwako, Ee Mwokozi,\nNatoa sasa.",
+   "verses": [
+    "Yote namtolea Yesu\nNampa moyo wote,\nNitampenda siku zote,\nNamwandama kila saa.",
+    "Yote namtolea Yesu,\nNainamia pake;\nNimeacha na anasa,\nKwako Yesu nipokee.",
+    "Yote namtolea Yesu,\nNifanye niwe wako;\nNipe Roho yako, Bwana,\nAnilinde daima.",
+    "Yote namtolea Yesu,\nNami naona sasa\nFuraha ya ukombozi;\nNasifu jina lake."
+   ]
+  },
+  {
+   "number": 53,
+   "title": "Wewe Umechoka Sana?",
+   "englishTitle": "Art Thou Weary, Art Thou Languid?",
+   "reference": "N.S. 387 C.H. 380 S.S. 401 R. 152",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Wewe umechoka sana?\nWataka raha?\nKwake Yesu utapata\nFuraha.",
+    "Alama anazo Yeye?\nSasa! Makovu\nYa mikono, na miguu,\nNa mbavu.",
+    "Nacho kimevikwa taji\nKichwa cha huba?\nAlivikwa taji kweli\nMiiba.",
+    "Huku nikimfuata\nNipate nini?\nMaonjo nje na ndani\nAmani.",
+    "Kwamba namwandama Bwana,\nMwisho ni nini?\nNi furaha na salama\nMbinguni."
+   ]
+  },
+  {
+   "number": 54,
+   "title": "Yesu Nataka Kutakaswa Sana",
+   "englishTitle": "Lord Jesus, I Long To Be Perfectly Whole",
+   "reference": "N.K. 13 C.H. 463 S.S 569 R. 156",
+   "language": "sw",
+   "chorus": "Mweupe tu, ndiyo mweupe,\nUkiniosha nitakuwa safi.",
+   "verses": [
+    "Yesu nataka kutakaswa sana,\nNataka moyo uwe enzi yako.\nUkiangushe kilichoinuka\nUnioshe sasa niwe mweupe.",
+    "Bwana Yesu, unitazame sasa,\nUnifanye niwe dhabihu hai;\nNajitoa kwako, na moyo wote;\nUnioshe sasa niwe mweupe.",
+    "Bwana kwa hiyo nakuomba sana,\nNakungojea miguuni pako,\nNaomba unioshe damuni tu,\nUnioshe sasa niwe mweupe.",
+    "Bwana ninadumu kukungojea,\nNiumbie moyo safi, Ee Mungu,\nWanaokujia hutupi kamwe,\nUnioshe sasa niwe mweupe."
+   ]
+  },
+  {
+   "number": 55,
+   "title": "Nipe Moyo Wenye Sifa",
+   "englishTitle": "Oh For A Heart To Praise My God",
+   "reference": "N.S. 363 C.H. 461* S.S. 327*",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Nipe moyo wenye sifa\nSio wa utumwa;\nMoyo ulionyunyizwa\nDamu ya thamani.",
+    "Moyo msikizi, moyo\nWa kunyenyekea,\nMoyo utawaliwao\nNa Mwokozi pia.",
+    "Wenye kutubu, mnyonge,\nSadiki, amini;\nKamwe, kamwe asitengwe\nAkaaye ndani.",
+    "Mpya, mwema na mawazo\nMwingi wa mapenzi\nNawe uwe kielelezo\nMoyo wa Mwokozi.",
+    "Ni uule moyo wako;\nMoyo wa huruma\nYesu, natamani kwako\nKukujua vyema.",
+    "Na ya midomo matunda\nYako, nipe nami;\nAmani isiyokoma\nIwe yangu mimi.",
+    "Nitie yako tabia,\nInishukie juu;\nJina lako nipe pia,\nNdilo la pendo tu.",
+    "Ni wa Baba utukufu;\nMwana atukuke;\nNa Roho Mtakatifu\nU Utatu pweke."
+   ]
+  },
+  {
+   "number": 56,
+   "title": "Ni Siku Kuu Siku Ile",
+   "englishTitle": "O Happy Day That Fixed My Choice",
+   "reference": "N.S. 255 C.H. 320 S.S. 866 R. 622",
+   "language": "sw",
+   "chorus": "Siku kuu! Siku kuu!\nYa kuoshwa dhambi zangu kuu!\nHukesha na kuomba tu,\nAnaniongoza miguu.",
+   "verses": [
+    "Ni siku kuu siku ile\nYa kumkiri Mwokozi!\nMoyo umejaa tele,\nKunyamaza hauwezi.",
+    "Tumekwisha kupatana\nMimi wake, Yeye wangu,\nNa sasa nitamwandama,\nNikiri neno la Mungu.",
+    "Moyo tulia kwa Bwana\nKiini cha raha yako,\nHuna njia mbili tena;\nYesu ndiye njia yako.",
+    "Nadhiri yangu ya mbele\nNitaiweka daima,\nHata ije siku ile\nYa kwonana kwa salama."
+   ]
+  },
+  {
+   "number": 57,
+   "title": "Naendea Msalaba",
+   "englishTitle": "I Am Coming To The Cross",
+   "reference": "N.K. 21 C.H. 551 S.S. 477 R. 289",
+   "language": "sw",
+   "chorus": "Nakutumaini tu,\nEwe Mwana wa Mungu;\nNainamia kwako;\nNiponye, Mponya wangu.",
+   "verses": [
+    "Naendea Msalaba,\nNi mnyonge na mpofu,\nYapitayo naacha,\nNipone Msalabani.",
+    "Nakulilia sana:\nNalemewa na dhambi;\nPole Yesu asema;\n\"Nitazifuta zote\".",
+    "Natoa vyote kwako,\nNafasi nazo nguvu,\nRoho yangu na mwili,\nViwe vyako milele.",
+    "Kwa damu yake sasa,\nNimegeuka roho,\nNikaziacha tamaa\nNimfuate Yesu tu.",
+    "Yesu yuaja tena!\nNimepevuka kwake,\nKila chembe kamili;\nMsifuni Yeye Mponya!"
+   ]
+  },
+  {
+   "number": 58,
+   "title": "Mwamba Wenye Imara",
+   "englishTitle": "Rock Of Ages, Cleft For Me",
+   "reference": "N.S. 106 C.H. 387 S.S. 237 2nd tune",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mwamba wenye imara\nKwako nitajificha!\nMaji hayo na damu\nYaliyotoka humu,\nHunisafi na dhambi,\nHunifanya mshindi.",
+    "Kwa kazi zote pia\nSitimizi sheria.\nNijapofanya bidii,\nNikilia na kudhii,\nHayaishi makosa;\nNdiwe wa kuokoa.",
+    "Sina cha mkononi,\nNaja Msalabani;\nNili tupu, nivike;\nNi mnyonge, nishike;\nNili mchafu naja,\nNioshe nisijafa.",
+    "Nikungojapo chini,\nNakwenda kaburini;\nNipaapo Mbinguni,\nNa kukwona enzini:\nRoho yangu na iwe\nRahani mwako wewe."
+   ]
+  },
+  {
+   "number": 59,
+   "title": "Peleleza Ndani Yangu",
+   "englishTitle": "Search Me, O God, My Actions Try",
+   "reference": "N.S 349 C. & F. 22",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Peleleza ndani yangu,\nIwe safi nia,\nKwangu kama kwako Mungu,\nIdhihiri pia.",
+    "Peleleza moyo wangu\nUnifunulie,\nYaliyomo ndani yangu\nNami niyajue.",
+    "Kwanza washa zako tambi,\nKumefunga giza;\nNijue ambavyo dhambi\nNi la kuchukiza.",
+    "Peleleza na mawazo,\nNi mbegu za mambo,\nAsili ya machukizo,\nMaumbuo - umbo.",
+    "Zidi kuyapeleleza\nKatikati yangu\nHata wishe nifundisha\nUdhaifu wangu.",
+    "Hapo nikikwinamia\nMbele zako, Mungu,\nHakika nitakujua\nU Mpenzi wangu."
+   ]
+  },
+  {
+   "number": 60,
+   "title": "Waponyeni Watu",
+   "englishTitle": "Rescue The Perishing",
+   "reference": "N.S. 88 C.H. 511 S.S. 814 R. 435",
+   "language": "sw",
+   "chorus": "Walio kifoni waokoeni,\nMwokozi yuko, wahubirini.",
+   "verses": [
+    "Waponyeni watu wamo kifoni,\nWatoeni walio shimoni;\nNa aangukaye mumzuie;\nYa Bwana Yesu wahubirini.",
+    "Wajapokawia anangojea,\nAwasubiri waje tobani;\nMsiwadharau, muwaonyeni;\nHuwasamehe; wakiamini.",
+    "Myoyoni mwa ndani yule Shetani\nAmeyaseta mawazo yao;\nLakini kwa Bwana huwa mazima,\nTukiwavuta kwa pole hao.",
+    "Kawaokoeni waje njiani,\nMutimize mapenzi ya Bwana;\nNa kwa nguvu zake warudi kwake,\nKwa subira waonyeni sana."
+   ]
+  },
+  {
+   "number": 61,
+   "title": "Tumesikia Mbiu",
+   "englishTitle": "We Have Heard A Joyful Sound",
+   "reference": "N.K. 97 L.S. 305 S.S. 1079 R. 200",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Tumesikia mbiu:\nYesu, lo! Aponya\nUtangazeni kote,\nYesu, lo! Aponya.\nTiini amri hiyo;\nNchini na baharini,\nEnezeni mbiu hii;\nYesu, lo! Aponya.",
+    "Imbeni na vitani:\nYesu, lo! Aponya;\nKwa nguvu ya kombozi,\nYesu, lo! Aponya.\nImbeni wenye shida,\nUnapoumwa moyo.\nNa kaburini imba:\nYesu, lo! Aponya.",
+    "Mawimbini uenee:\nYesu, lo! Aponya;\nWenye dhambi jueni:\nYesu, lo! Aponya.\nVisiwa na viimbe,\nVilindi itikeni,\nNa nchi shangilieni:\nYesu, lo! Aponya.",
+    "Upepo utangaze:\nYesu, lo! Aponya;\nMataifa yashangaa:\nYesu, lo! Aponya.\nMilimani, bondeni,\nSauti isikike\nYa wimbo wa washindi:\nYesu, lo! Aponya."
+   ]
+  },
+  {
+   "number": 62,
+   "title": "Bwana Wa Mabwana",
+   "englishTitle": "The Everlasting Gospel",
+   "reference": "N.S. 80 S.S. 1199* Tune: National Anthem",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Bwana wa mabwana,\nMwenye nguvu sana\nTwakusihi:\nNeno la milele\nNa liende mbele,\nWaongoke tele\nKwa Mwokozi.",
+    "Tunaowaona\nWanavyopatana\nKulipinga,\nHawataliweza\nNeno, kulitweza:\nHuwaje! Kucheza\nNa upanga?",
+    "Heri wajitunze\nIli wapatane\nNa Mwokozi;\nWatafute sana,\nWapate kuona\nYesu kuwa Bwana,\nMkombozi.",
+    "Mungu awaita\nWasije kukuta\nPigo lake;\nHakuona vyema\nWakose uzima\nAwape rehema,\nWaokoke.",
+    "Mwenye utukufu\nTunamshukuru\nYeye pweke!\nNasifiwe sana,\nBaba, naye Mwana,\nNa wa tatu tena\nRoho yake."
+   ]
+  },
+  {
+   "number": 63,
+   "title": "Ndugu Wa Kirohoni",
+   "englishTitle": null,
+   "reference": null,
+   "language": "sw",
+   "chorus": "Wapenzi wake Yesu\nTuliokombolewa,\nTujitoe kabisa\nWengi waponywe.",
+   "verses": [
+    "Ndugu wa kirohoni\nMliokombolewa,\nTafakarini sana\nYatupasayo.",
+    "Siku itatimia\nTutakapoulizwa\nWale wa nyumba zetu\nNa majirani.",
+    "Tujitoeni, ndugu,\nTukahubiri Injili.\nAtutumie Roho\nKuponya wengi."
+   ]
+  },
+  {
+   "number": 64,
+   "title": "Ujaribiwapo, Sifanye Dhambi",
+   "englishTitle": "Yield Not To Temptation",
+   "reference": "N.S. 264 L.S. 131 S.S. 698",
+   "language": "sw",
+   "chorus": "Umwombapo yu papo\nAkuongeze nguvu,\nAtakusaidia;\nYesu atakufaa.",
+   "verses": [
+    "Ujaribiwapo, sifanye dhambi,\nBali uzishinde, kwa Yesu kutii.\nFuliza kiume ushinde tamaa;\nYesu ni Mwokozi, hukuokoa.",
+    "Wepushe waovu, matusi dharau;\nHeshima la Mungu kamwe sisahau;\nFanya uhodari, uwe mpole,\nAtakuokoa hata milele.",
+    "Avumiliaye hupewa taji;\nTujaposumbuka tu washindaji,\nNa Mwokozi wetu hutuwezesha\nTusiwe kushindwa kama twakesha.",
+    "Wasiokombolewa\nNi wengi vijijini\nWataokolewaje\nTukiogopa?\nIli atuokoe,\nTusiwe waoga.",
+    "Bwana alijitoa,\nAkapotewa megi,\nIli atuokoe,\nTusiwe waoga.",
+    "Aliyetununua,\nKwa kuimwaga damu,\nAngalieni sana\nMsimwepuke."
+   ]
+  },
+  {
+   "number": 65,
+   "title": "Safari",
+   "englishTitle": "Hold The Fort",
+   "reference": "N.S 389 T.H. 273 S.S 669",
+   "language": "sw",
+   "chorus": "Ng'oani! Tujifungeni!\nTwende zetu juu!\nKristo ndiye kiongozi;\nTusihofu tu.",
+   "verses": [
+    "Katika safari yetu\nKwenda Mbinguni\nTusiishe siku zetu\nUsingizini.",
+    "Atwekwe badala yetu\nMwenyewe Bwana;\nYesu kiongozi wetu\nAtapokea.",
+    "Kisimani, maji tele,\nMaji mazima!\nMaji hayo, ya milele\nYana neema.",
+    "Njiani miiba mingi,\nYatuumiza;\nHofu na hatari nyingi,\nSana zakaza.",
+    "Kweli, njia ya Mbinguni\nNi ya mashaka;\nTuwe na Yesu njiani\nMara hufika."
+   ]
+  },
+  {
+   "number": 66,
+   "title": "Po Pote Mashamba Yajaa",
+   "englishTitle": "Far And Near The Fields",
+   "reference": "N.S. 79 C.H. 523 S.S. 1086 R. 638",
+   "language": "sw",
+   "chorus": "Mwenye mavuno, twasihi\nUpeleke wavuni,\nWakusanye mazao,\nHata kazi iishe.",
+   "verses": [
+    "Po pote mashamba yajaa\nTele nafaka pevu,\nPo pote yang'aa meupe\nBondeni na nyandani.",
+    "Wapeleke uchaoni,\nWaende na jotoni,\nMpaka jua lishukapo\nWakusanye ko kote.",
+    "Watenda kazi wa Bwana\nMlete sasa mazao\nNa jioni ingieni\nKwake na furaha kuu."
+   ]
+  },
+  {
+   "number": 67,
+   "title": "Bwana Uliyewaita",
+   "englishTitle": "Thou Who Didst Call Thy Saints Of Old",
+   "reference": "N.S. 534 C.H. 523* S.S. 1086",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Bwana uliyewaita\nWatakatifu wako,\nWawe mitume, wachunga,\nWalishe kundi lako;\nWanyonge na wenye hofu\nWakawa mashujaa,\nNa wapole wa kunena\nWasiwe kunyamaa.",
+    "Hata leo wawataka\nWatakatifu wako,\nNawe wauliza tena,\nNi nani aliyeko\nAtakaye nimtume\nAfundishe vijana?\n\"Ni tayari, Bwana wangu,\nNitume mimi Bwana.\"",
+    "Nitume na mimi, Bwana,\nKama ulivyotumwa,\nHabari ya msamaha,\nNa dhambi kutubiwa,\nNiwahubiri wakosa,\nNa waliopotea,\nWokovu u wake Bwana,\nAliyewafilia.",
+    "Astahiliye hapana\nKutamka habari,\nLakini Wewe waweza\nKutufanya tayari.\nNeno lako tulijue,\nTupe na Roho wako,\nHayatakuwa ya bure,\nHaya Maneno yako."
+   ]
+  },
+  {
+   "number": 68,
+   "title": "Mungu Msaada Wetu",
+   "englishTitle": "O God, Our Help In Ages Past",
+   "reference": "N.S. 308 C.H. 604 S.S 513 H.C. 279",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mungu Msaada wetu\nTangu myaka yote,\nNdiwe Tumaini letu\nLa zamani zote.",
+    "Kivuli cha kiti chako\nNdiyo Ngome yetu.\nWatosha mkono wako\nNi ulinzi wetu.",
+    "Kwanza havijakuwako\nNchi na milima,\nNdiwe Mungu; chini yako\nTwakaa salama.",
+    "Na myaka elfu ni kama\nSiku moja kwako;\nUtatulinda daima\nTu wenyeji wako.",
+    "Binadamu huondoka,\nMwisho hana kitu;\nKama ndoto hutoweka\nNdiyo hali yetu.",
+    "Ila Wewe Mungu wetu\nNdiwe wa kudumu;\nNdiwe bora, Ngome yetu\nTwakaa dawamu."
+   ]
+  },
+  {
+   "number": 69,
+   "title": "Twendeni Askari",
+   "englishTitle": "Onward, Christian Soldiers",
+   "reference": "N.S. 414 C.H. 493 S.S. 706",
+   "language": "sw",
+   "chorus": "Twende askari watu wa Mungu;\nYesu yuko mbele, tumwandame juu.",
+   "verses": [
+    "Twendeni askari, watu wa Mungu;\nYesu yuko mbele, tumwandame juu.\nAmetangulia Bwana vitani,\nTwende mbele kwani ndiye amini.",
+    "Jeshi la Shetani, likisikia\nJina la Mwokozi, litakimbia,\nKelele za shangwe zivume nchi;\nNdugu inueni zenu sauti.",
+    "Kweli kundi dogo, watu wa Mungu\nSisi na mababa tu moja fungu.\nHatutengwi nao, moja imani,\nTumaini moja, na moja dini.",
+    "Haya mbele watu nasi njiani,\nInueni myoyo, nanyi sifuni;\nHeshima na sifa ni ya Mfalme,\nJuu hata chini, sana zivume."
+   ]
+  },
+  {
+   "number": 70,
+   "title": "Yesu Atuchunga",
+   "englishTitle": "Jesus Is Our Shepherd",
+   "reference": "N.S. 464 G.B. 653 S.S. 1153",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Yesu atuchunga,\nMchunga wetu,\nNaye atufuta\nMachozi yetu;\nMkononi mwake\nHatuna hofu,\nDaima twapata\nKwake wokovu.",
+    "Yesu atuchunga\nTumemjua,\nNa sauti yake\nTwaitambua;\nNaye akituonya\nNi kwa upole,\nTu kondoo zake\nHata milele.",
+    "Yesu atuchunga;\nAliwafia\nKondoo wakubwa\nNa wana pia;\nKwamba awajua,\nKondoo zake,\nHutiwa alama\nYa damu yake.",
+    "Yesu atuchunga;\nMikono yake\nImewaambata\nKondoo zake;\nHapati wadhuru\nAdui yule,\nYesu awalinda\nHata milele."
+   ]
+  },
+  {
+   "number": 71,
+   "title": "Mteteeni Yesu",
+   "englishTitle": "Stand Up, Stand Up For Jesus",
+   "reference": "N.S. 373 C.H. 483 S.S. 680 R.52",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mteteeni Yesu,\nMlio askari;\nInueni beramu,\nMukae tayari,\nKwenda naye vitani,\nSisi hatuchoki\nHata washindwe pia\nYeye amiliki.",
+    "Mteteeni Yesu,\nVita ni vikali;\nLeo siku ya Bwana,\nAtashinda kweli,\nWaume twende naye,\nAdui ni wengi,\nLakini kwake Bwana\nTuna nguvu nyingi.",
+    "Mteteeni Yesu,\nWenye ushujaa;\nNguvu zenu za mwili\nHazitatufaa;\nSilaha ya Injili\nVaeni daima,\nKesheni mkiomba,\nSirudini nyuma.",
+    "Mteteeni Yesu,\nVita ni vikali,\nWengi wamdharau,\nHawamkubali;\nIla atamiliki\nTusitie shaka,\nKuwa naye vitani\nTwashinda hakika."
+   ]
+  },
+  {
+   "number": 72,
+   "title": "Twendeni! Haraka!",
+   "englishTitle": "Speed Away! Speed Away!",
+   "reference": "C.H. 513 S.S. 1072 R. 633",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Twendeni! Haraka! Tupeleke Neno\nLiwe mwanga kwa nchi zilizo giza.\nBwana alisema nendeni po pote\nKawafundisheni mataifa yote.\nPelekeni Injili kwa Jina la Yesu\nUpesi! Twendeni haraka!",
+    "Twendeni! Haraka! Tupeleke Neno\nLa upendo wa Mungu kwa watu wote;\nAliyeupenda sana ulimwengu\nAkamtoa Yesu Mwana wake pekee\nKaleta wokovu, tumtangazeni\nUpesi! Twendeni haraka!",
+    "Twendeni! Haraka! Tupeleke Neno\nLa uzima kwa watu waliokufa.\nMateka ya Shetani litafungua\nLitaponyesha na kuwapa amani.\nTwendeni upesi, tukawaokoe\nUpesi! Twendeni haraka!"
+   ]
+  },
+  {
+   "number": 73,
+   "title": "Yesu Zamani Bethilehemu",
+   "englishTitle": "Jesus My Saviour, To Bethlehem Came",
+   "reference": "N.S. 156 L.S 168 S.S. 40 R. 115",
+   "language": "sw",
+   "chorus": "Akaja kwa mimi; akaja kwa mimi;\nNdiye Mwokozi wa ulimwengu,\nAkaja kwa mimi.",
+   "verses": [
+    "Yesu zamani Bethilehemu\nAliyezaliwa kwa aibu,\nNdiye Mwokozi wa ulimwengu,\nAkaja kwa mimi.",
+    "Yesu akafa Msalabani,\nKuniponya akalipa deni,\nNi la ajabu ya jinsi gani\nKunifia mimi!",
+    "Ni Yeye Huyo tangu asili:\nNa nilipotanga-tanga mbali\nAlikuja kwa upole, kweli\nKuniita mimi.",
+    "Yesu Kristo atarudi tena,\nHilo lanifurahisha sana,\nYeye Bwana akionekana\nKunijia mimi."
+   ]
+  },
+  {
+   "number": 74,
+   "title": "Wachunga Walipolinda",
+   "englishTitle": "While Shepherds Watched Their Flocks",
+   "reference": "N.S. 67 S.S. 33 R. 501",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Wachunga walipolinda\nKucha nyama zao,\nMalaika mtukufu\nAlishuka kwao.",
+    "Wakacha sana wachunga,\nAkawatuliza,\n\"Nawaletea habari\nYa kuwapendeza.\"",
+    "\"Mji ule wa Daudi\nLeo amezawa\nMwokozi, ni Kristo Bwana,\nIlivyoandikwa\".",
+    "\"Huyo mwana wa Mbinguni\nAtaonekana,\nAmelazwa kihorini\nMalazi hapana.\"",
+    "Alipokwisha yanena\nMalaika hao\nWaliimba wimbo huu\nUsio na mwisho:",
+    "\"Enzi ni yake Mungu juu,\nNa nchi salama,\nKwa watu nao radhi kuu,\nSasa na daima.\""
+   ]
+  },
+  {
+   "number": 75,
+   "title": "Waimba, Sikizeni",
+   "englishTitle": "Hark, The Herald Angels Sing",
+   "reference": "N.S. 66 C.H. 95 S.S. 30 R. 42",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Waimba, sikizeni,\nMalaika Mbinguni;\nWimbo wa tamu sana\nWa pendo zake Bwana,\n\"Duniani salama,\nKwa wakosa rehema.\"\nSisi sote na twimbe\nNao wale wajumbe;\nWaimba, sikizeni,\nMalaika Mbinguni.",
+    "Ndiye Bwana wa Mbingu,\nTangu milele Mungu,\nAmejivua enzi,\nAlivyo na mapenzi,\nAtaka kutuponya,\nKutuzalisha upya,\nWaimba sikizeni,\nMalaika Mbinguni.",
+    "Mtukufu wa amani\nAmetoka Mbinguni,\nJua la haki, ndiye\nAtumulikiaye,\nAmezaliwa mwili,\nMwana wa mwanamwali;\nAmetoka enzini\nKuja ulimwenguni\nMwokozi atufie,\nIli tusipotee.\nWaimba, sikizeni,\nMalaika Mbinguni.",
+    "Njoo upesi, Bwana,\nTwakutamani sana;\nKaa nasi, Mwokozi\nVita hatuwezi;\nVunja kichwa cha nyoka,\nSura zako andika,\nTufanane na Wewe,\nKwetu sifa upewe,\nWaimba, sikizeni,\nMalaika Mbinguni."
+   ]
+  },
+  {
+   "number": 76,
+   "title": "Njoni Na Furaha, Enyi Wa Imani",
+   "englishTitle": "O Come, All Ye Faithful",
+   "reference": "N.S. 59 C.H. 93 S.S. 31 R. 40",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Njoni na furaha, enyi wa imani,\nNjoni Bethilehemu upesi!\nAmezaliwa jumbe wa Mbinguni;\nNjoni tumuabudu, njoni tumuabudu,\nNjoni tumuabudu Mwokozi.",
+    "Mungu wa waungu, Mwanga wa mianga,\nAmekuwa radhi kuzaliwa;\nMungu wa kweli, wala si kiumbe;\nNjoni tumuabudu, njoni tumuabudu,\nNjoni tumuabudu Mwokozi.",
+    "Jeshi la Mbinguni, imbeni kwa nguvu!\nMbingu zote na zijae sifa!\nSifuni Mungu aliye Mbinguni;\nNjoni tumuabudu, njoni tumuabudu,\nNjoni tumuabudu Mwokozi.",
+    "Ewe Bwana Mwema, twakubarikia,\nYesu, utukufu uwe wako;\nNeno la Baba limekuwa mwili;\nNjoni tumuabudu, njoni tumuabudu,\nNjoni tumuabudu Mwokozi."
+   ]
+  },
+  {
+   "number": 77,
+   "title": "Msalabani Pa Mwokozi",
+   "englishTitle": "Down At The Cross",
+   "reference": "N.S. 135 C.H. 259 R. 192",
+   "language": "sw",
+   "chorus": "Mwana wa Mungu, Mwokozi wangu,\nAkaniokoa Mpenzi, Mwana wa Mungu.",
+   "verses": [
+    "Msalabani pa Mwokozi,\nHapo niliomba upozi,\nAkaniokoa Mpenzi,\nMwana wa Mungu.",
+    "Chini ya Mti msumbufu,\nNiliomba utakatifu,\nAlinikomboa kwa damu,\nMwana wa Mungu.",
+    "Aliniokoa dhambini,\nIkawa kunikaa ndani;\nAliponifia Mtini,\nMwana wa Mungu.",
+    "Damu ya Yesu ya thamani,\nHuniokoa makosani;\nHuniendesha wokovuni,\nMwana wa Mungu.",
+    "Hicho kijito cha gharama;\nLeo jivike kwa kuzama,\nKwake uuone uzima,\nMwana wa Mungu."
+   ]
+  },
+  {
+   "number": 78,
+   "title": "Sioshwi Dhambi Zangu",
+   "englishTitle": "What Can Wash Away My Sins",
+   "reference": "N.S. 261 C.H. 261 S.S. 874 R. 99",
+   "language": "sw",
+   "chorus": "Hakuna kabisa\nDawa ya makosa\nYa kututakasa,\nIla damu yake Yesu.",
+   "verses": [
+    "Sioshwi dhambi zangu,\nBila damu yake Yesu.\nHapendezewi Mungu,\nBila damu yake Yesu.",
+    "La kunisafi sina\nIla damu yake Yesu.\nWala udhuru tena,\nIla damu yake Yesu.",
+    "Sipati patanishwa,\nBila damu yake Yesu.\nHukumu yanitisha,\nBila damu yake Yesu.",
+    "Sipati tumaini,\nBila damu yake Yesu.\nWema wala amani,\nBila damu yake Yesu.",
+    "Yashinda ulimwengu,\nHiyo damu yake Yesu.\nNa kutufikisha juu,\nHiyo damu yake Yesu.",
+    "Twaimba: Utukufu\nUna damu yake Yesu.\nMilele twaisifu\nHiyo damu yake Yesu."
+   ]
+  },
+  {
+   "number": 79,
+   "title": "Msalaba Wa Aibu",
+   "englishTitle": null,
+   "reference": null,
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Msalaba wa aibu,\nUlinipa amani;\nUliniondoa kifungoni,\nNilimotesekea.",
+    "Ee, Mwokozi wangu, Yesu,\nNitamwendea nani?\nNajiweka Msalabani,\nNikaoshwe damuni.",
+    "Nakupenda Bwana Yesu,\nKwa kunipenda kwako,\nNapendezwa nikutumikie\nMaisha yangu yote.",
+    "Usifiwe Bwana Yesu,\nKwa ulivyonifia,\nAleluya, nakushukuru\nUliyenikomboa.",
+    "Msalaba ulishinda\nNguvu zake adui,\nIli mimi nikombolewe,\nNiwe mwana wa Mungu."
+   ]
+  },
+  {
+   "number": 80,
+   "title": "Wamwendea Yesu Kwa Kusafiwa",
+   "englishTitle": "Have You Been To Jesus For The Cleansing Power?",
+   "reference": "N.S. 267 T.H. 121 S.S. 379 R. 171",
+   "language": "sw",
+   "chorus": "Kuoshwa, kwa damu\nItutakasayo ya Kondoo;\nZiwe safi nguo nyeupe mno;\nUmeoshwa kwa damu ya Kondoo?",
+   "verses": [
+    "Wamwendea Yesu kwa kusafiwa,\nNa kuoshwa kwa damu ya Kondoo?\nJe, neema yake umemwagiwa?\nUmeoshwa kwa damu ya Kondoo?",
+    "Wamwandama daima Mkombozi\nNa kuoshwa kwa damu ya Kondoo?\nYako kwa Msulubiwa makazi,\nUmeoshwa kwa damu ya Kondoo?",
+    "Atakapokuja Bwana-arusi\nUwe safi kwa damu ya Kondoo!\nYafae kwenda Mbinguni mavazi\nYafuliwe kwa damu ya Kondoo.",
+    "Yatupwe yalipo na takataka,\nNa uoshwe kwa damu ya Kondoo.\nHuoni kijito chatiririka\nNa uoshwe kwa damu ya Kondoo?"
+   ]
+  },
+  {
+   "number": 81,
+   "title": "Chini Ya Msalaba",
+   "englishTitle": "Beneath The Cross Of Jesus",
+   "reference": "N.S. 171 C.H. 108 S.S 139 G.B. 448",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Chini ya Msalaba\nNataka simama;\nNdio mwamba safarini,\nWa kivuli chema;\nNi kweli kwa roho yangu\nNi tuo kamili,\nTatua mzigo wangu\nWakati wa hari.",
+    "Hapa ni pema sana,\nNi ngome kamili;\nHapa yameonekana,\nMapenzi ya kweli;\nKama alivyoonyeshwa\nYakobo zamani,\nMsalaba umekuwa\nNgazi ya Mbinguni.",
+    "Na Yesu Msalabani\nWalimkemea,\nAlikufa niokoke\nNiliyepotea;\nNaona ajabu sana\nYa mambo mawili\nJinsi alivyonipenda,\nNisiyestahili.",
+    "Atakayeonana,\nNa Yesu Mbinguni,\nNjia yake aanzapo\nNi Msalabani;\nWokovu upo hapa tu,\nMwingine hapana,\nKisha kuna furaha kuu\nPamoja na Bwana."
+   ]
+  },
+  {
+   "number": 82,
+   "title": "Sioni Haya Kwa Bwana",
+   "englishTitle": "At The Cross",
+   "reference": "N.S. 260 T.S.S. 269 S.S. 883",
+   "language": "sw",
+   "chorus": "Msalaba ndio asili ya mema,\nNikatua mzigo hapo;\nNina uzima, furaha daima,\nNjoni kafurahini papo.",
+   "verses": [
+    "Sioni haya kwa Bwana\nKwake nitang'ara!\nMti wake sitakana\nNi neno imara!",
+    "Kama kiti chake vivyo\nNi yake ahadi,\nAlivyowekewa navyo\nKamwe havirudi.",
+    "Bwana wangu, tena Mungu\nNdilo lake jina!\nHataacha roho yangu\nWala kunikana.",
+    "Atakiri langu jina\nMbele za Babaye,\nAnipe pahali tena\nMbinguni nikae."
+   ]
+  },
+  {
+   "number": 83,
+   "title": "Kwa Wingi Wa Nyama",
+   "englishTitle": "Not All The Blood Of Beasts",
+   "reference": "N.S. 247 C.H. 258 S.S. 117",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Kwa wingi wa nyama,\nNa sadaka pia,\nHupata wapi salama,\nKwondoa hatia?",
+    "Sadaka ni Yesu,\nHwondoa makosa;\nDhabihu mwenye jina kuu,\nAtanitakasa.",
+    "Kwa yangu imani\nNikuweke sasa\nMkono mwako kichwani\nKukiri makosa.",
+    "Roho yakumbuka\nMambo ya Mtini,\nMzigo ulijitweka,\nNdiyo yangu deni.",
+    "Deni hutanguka,\nTukimuamini;\nKwa damu tumeokoka,\nTwimbe furahani."
+   ]
+  },
+  {
+   "number": 84,
+   "title": "Niwonapo Mti Bora",
+   "englishTitle": "When I Survey The Wondrous Cross",
+   "reference": "N.S. 169 C.H. 123 G.B. 71 R. 573",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Niwonapo Mti bora\nKristo aliponifia,\nKwangu pato ni hasara\nKiburi nakichukia.",
+    "Na nisijivune, Bwana,\nIla kwa mauti yako;\nUpuzi sitaki tena,\nNi chini ya damu yako.",
+    "Tangu kichwa hata nyayo,\nZamwagwa pendo na hamu,\nNdako pweke hamu hiyo,\nPendo zako zimetimu.",
+    "Vitu vyote vya dunia\nSi sadaka ya kutosha;\nPendo zako zaniwia\nNafsi, mali, na maisha."
+   ]
+  },
+  {
+   "number": 85,
+   "title": "Ni \"Mtu Wa Simanzi\"",
+   "englishTitle": "\"Man Of Sorrows,\" What A Name",
+   "reference": "N.S. 160 L.S. 82 S.S. 102",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Ni \"Mtu wa Simanzi\",\nMwana wa Mwenye enzi\nMwenye mengi mapenzi!\nAsifiwe Bwana Yesu!",
+    "Akawa matesoni,\n\"Mungu Mwana\" yakini\nAkatoka Mbinguni:\nAsifiwe Bwana Yesu!",
+    "Akapata dhihaka,\nMzoea-mashaka\nNdiye yetu sadaka:\nAsifiwe Bwana Yesu!",
+    "Tu wenye dhambi sana;\nKwake dhambi hamna,\nNa Mungu twapatana:\nAsifiwe Bwana Yesu!",
+    "Alikufa Mtini,\nAkalia dhikini,\nSasa yuko Mbinguni:\nAsifiwe Bwana Yesu!",
+    "Punde atarejea,\nYesu kutunyakua,\nNdipo tutamwimbia:\nAsifiwe Bwana Yesu!"
+   ]
+  },
+  {
+   "number": 86,
+   "title": "Damu Imebubujika",
+   "englishTitle": "There Is A Fountain Filled With Blood",
+   "reference": "N.S. 145 C.S.S.H. 236 S.S. 129",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Damu imebubujika,\nNi ya Imanweli,\nWakioga wenye taka\nHusafiwa kweli.",
+    "Ilimpa kushukuru\nMwivi mautini;\nNami nisiye udhuru,\nYanisafi ndani.",
+    "Kondoo wa kuuawa,\nDamu ina nguvu,\nWako wote kuokoa\nKwa utimilivu.",
+    "Bwana, tangu damu yako\nKunisafi kale,\nNimeimba sifa zako;\nTaimba milele.",
+    "Nikifa tazidi kwimba\nSifa za wokovu,\nUlimi ujaponyamaa\nVumbini mwa ufu.",
+    "Bwana, umenikirimu\nNisiyestahili\nKwa damu yako, sehemu\nYa mali ya kweli.",
+    "Nikubali kukwimbia\nMbinguni milele,\nMungu nitakusifia\nJina lako pweke."
+   ]
+  },
+  {
+   "number": 87,
+   "title": "Deni Ya Dhambi Ilimalizika",
+   "englishTitle": "Jesus Paid It All",
+   "reference": "C.H. 549 S.S. 855 R. 198",
+   "language": "sw",
+   "chorus": "Deni ya dhambi,\nMsalabani\nIlimalizikia,\nNi huru kabisa.",
+   "verses": [
+    "Deni yangu ya dhambi,\nYesu amelipa.\nKwake Msalabani\nNilipewa uzima.",
+    "Bwana Yesu asema,\n\"Mwanangu dhaifu,\nUwezo na ushindi\nHupatikana kwangu.\"",
+    "Bwana, kweli naona\nNguvu zako pekee\nHuondoa ukoma,\nNiwe kipya kiumbe.",
+    "Sina wema moyoni,\nNidai neema,\nNakubali kabisa,\nKwa damu kusafiwa.",
+    "Hata huko Mbinguni\nMiguuni pake,\n\"Yesu alinifia,\"\nNitaimba milele."
+   ]
+  },
+  {
+   "number": 88,
+   "title": "Ndiyo Damu Ya Baraka",
+   "englishTitle": "Blessed Be The Fountain Of Blood",
+   "reference": "N.S. 254 T.H. 34 S.S. 113 R. 104",
+   "language": "sw",
+   "chorus": "Safi kabisa; safi kabisa!\nNioshe katika damu;\nTakuwa safi kabisa.",
+   "verses": [
+    "Ndiyo damu ya baraka ituoshayo wakosa,\nKwake Bwana twaokoka, nasi twamsifu sasa;\nNimestahili hukumu, siwezi kujitakasa;\nNioshe katika damu, takuwa safi kabisa.",
+    "Yesu alivikwa miiba, na kuangikwa Mtini,\nNa maumivu si haba yaliyompata chini.\nNataka kijito hicho niende kuoga sasa;\nNdicho kinitakasacho, nami ni safi kabisa.",
+    "Baba, kweli nimekosa, moyo wangu ni dhaifu;\nDhambi ni nyingi kabisa, nipate wapi wokovu?\nYesu kijitoni pako naja naamini sasa;\nNioshe kwa damu yako, takuwa safi kabisa."
+   ]
+  },
+  {
+   "number": 89,
+   "title": "Kwa Kalvari",
+   "englishTitle": "At Calvary",
+   "reference": "L.S. 145 R. 773",
+   "language": "sw",
+   "chorus": "Rehema bure na neema,\nSamaha nalo nilipewa,\nNdipo aliponifungua\nKwa Kalvari.",
+   "verses": [
+    "Muda mwingi nilipotea,\nSikufahamu Msalaba,\nWala aliyenifilia,\nKwa Kalvari.",
+    "Kwa neno lake Bwana Mungu,\nNilijiona mimi mwovu,\nNikageuka na kutubu,\nKwa Kalvari.",
+    "Yote kwa Yesu namtolea,\nNdiye Mfalme wa pekee sasa,\nKwa furaha nitamwimbia,\nWa Kalvari.",
+    "Jinsi pendo lilivyo kuu,\nNeema ilishushwa toka juu,\nAlitufanyia wokovu\nKwa Kalvari."
+   ]
+  },
+  {
+   "number": 90,
+   "title": "Aliteswa, Aliteswa",
+   "englishTitle": "Wounded For Me",
+   "reference": "L.S. 117",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Aliteswa, aliteswa,\nMsalabani Yesu aliteswa,\nDhambi zangu ameziondoa,\nMahali pangu aliumizwa.",
+    "Alikufa, alikufa,\nMsalabani Yesu alikufa,\nKwa kifo chake nakombolewa,\nKwa kuwa Yesu alinifia.",
+    "'Kafufuka, 'kafufuka,\nKaburini Yesu alitoka,\nNami nimewekwa huru pia,\nKwa kuwa Yesu alifufuka.",
+    "Yuko hai, yuko hai,\nMbinguni anaishi Mwombezi,\nDaima huniombea mimi,\nKwa kuwa Yesu adumu hai.",
+    "Atarudi, atarudi,\nSiku moja Yesu atarudi,\nNa tumwonapo tutafurahi,\nKwa kupelekwa kwake Mbinguni.",
+    "Sifa kwake, sifa kwake,\nMbinguni na huimbwa milele,\nKwa furaha, masifu, na shangwe,\nTutamwimbia Yesu milele."
+   ]
+  },
+  {
+   "number": 91,
+   "title": "Mapenzi Yako Yafanyike",
+   "englishTitle": "Have Thine Own Way, Lord",
+   "reference": "L.S. 200 A.H. 146",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mapenzi yako yafanyike,\nWewe Mfinyazi, nami towe,\nUnifinyange upendavyo,\nMimi tayari, naja kwako.",
+    "Mapenzi yako yafanyike,\nUnihojie dhambi zote;\nUnisafishe vya kimwili,\nNiinamapo Msalabani.",
+    "Mapenzi yako yafanyike,\nMimi dhaifu, mimi mnyonge.\nUwezo wote, kwako kweli,\nSasa niponye, Ee, Mwokozi.",
+    "Mapenzi yako yafanyike,\nNatoa kwako vitu vyote,\nMaisha, mali, moyo, mwili,\nVyote ni vyako, kweli, kweli.",
+    "Mapenzi yako yafanyike,\nMapenzi yangu yavunjike,\nNinakubali uwe Bwana,\nNi mali yako, twaa kabisa.",
+    "Mapenzi yako yafanyike,\nUnitawale siku zote,\nSura ya Yesu umba kwangu,\nNijaze Roho nayo nguvu."
+   ]
+  },
+  {
+   "number": 92,
+   "title": "Nataka Nimjue Yesu",
+   "englishTitle": "More About Jesus",
+   "reference": "N.K. 61 L.S. 81 S.S. 571 R. 432",
+   "language": "sw",
+   "chorus": "Zaidi, zaidi, nimfahamu Yesu,\nNijue pendo lake, na\nWokovu wake kamili.",
+   "verses": [
+    "Nataka nimjue Yesu,\nNa nizidi kumfahamu,\nNijue pendo lake, na\nWokovu wake kamili.",
+    "Nataka nione Yesu,\nNa nizidi kusikia\nAnenapo Kitabuni,\nKujidhihirisha kwangu.",
+    "Nataka nifahamu, na\nNizidi kupambanua\nMapenzi yake, nifanye\nYale yanayompendeza.",
+    "Nataka nikae naye,\nKwa mazungumzo zaidi,\nNizidi kuwaonyesha\nWengine wokovu wake."
+   ]
+  },
+  {
+   "number": 93,
+   "title": "Bwana Amefufuka",
+   "englishTitle": "Christ The Lord Is Risen Today",
+   "reference": "N.S. 174 L.S. 289 S.S. 158",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Bwana amefufuka, Aleluya.\nTwimbe na malaika, Aleluya.\nSifa zetu na shangwe, Aleluya.\nNa zao zisitengwe, Aleluya.",
+    "Ukombozi timamu, Aleluya.\nUmetimu kwa damu, Aleluya.\nMshindi asifiwe, Aleluya.\nYu hai kwa milele. Aleluya.",
+    "Jiwe, lindo, muhuri, Aleluya.\nVi wapi? Na kaburi? Aleluya.\nKifo hakimuweki, Aleluya.\nAmetoka peponi, Aleluya.",
+    "Yu hai Mtukufu; Aleluya.\nCha kifo hatuhofu! Aleluya.\nAlitufia sisi, Aleluya.\nTuwe mahuru nasi, Aleluya.",
+    "Kichwa chatangulia, Aleluya.\nTupae, nasi, pia!, Aleluya.\nKwa kuwa tuna fungu, Aleluya.\nMti, kaburi, Mbingu, Aleluya.",
+    "Ndiwe Mwokozi wetu, Aleluya.\nSifa ni yako Yesu, Aleluya.\nUtukuzwe pekeo, Aleluya.\nNi Wewe Ufufuo, Aleluya."
+   ]
+  },
+  {
+   "number": 94,
+   "title": "Siku Ya Mbingu Kujawa Na Sifa",
+   "englishTitle": "One Day When Heaven Was Filled With His Praises",
+   "reference": "N.S. 249 S.M. H. 107 G.B. 129",
+   "language": "sw",
+   "chorus": "Alinipenda, alinifia,\nAmeondoa na dhambi zangu;\nAlifufuka nipewe haki,\nYuaja tena Mwokozi wangu.",
+   "verses": [
+    "Siku ya Mbingi kujawa na sifa,\nDhambi zilizidi duniani;\nYesu akaja azaliwe mtu,\nAwe na watu ulimwenguni.",
+    "Na siku moja walikwenda naye,\nWakamkaza Msalabani;\nAliumia, aliaibishwa,\nIli atuokoe dhambini.",
+    "Siku hiyo wakamlaza chini\nKaburini alipumzika;\nMatumaini yetu wenye dhambi,\nNi Mwokozi, kwake twaokoka.",
+    "Kaburi likashindwa kumshika;\nJiwe likatoka mlangoni,\nAlifufuka kwa kushinda kwake,\nNaye yuko milele Mbinguni.",
+    "Siku moja atatujia tena;\nUtukufu wake tutaona;\nAtawaleta na wapenzi wetu;\nMwokozi wangu, tutaonana."
+   ]
+  },
+  {
+   "number": 95,
+   "title": "Hivi Vita Vimekoma",
+   "englishTitle": "The Strife Is O'er",
+   "reference": "N.S. 180 C.H. 127 G.B. 165",
+   "language": "sw",
+   "chorus": "Aleluya! Aleluya!\nAleluya!",
+   "verses": [
+    "Hivi vita vimekoma,\nVimeshindwa na uzima,\nNa asifiwe daima,\nBwana Yesu.",
+    "Nguvu za kifo ni hizo,\nIla hazina uwezo,\nNdizo sasa avunjazo,\nBwana Yesu.",
+    "Siku tatu za huzuni,\nKisha atoka ufuni,\nAsifiwe duniani\nBwana Yesu.",
+    "Mapingu ameyavunja,\nMbingu amezifungua,\nNasi sasa twamwimbia,\nBwana Yesu.",
+    "Na ulivyopigwa Wewe,\nNi kwamba tufunguliwe,\nMilele na usifiwe\nBwana Yesu."
+   ]
+  },
+  {
+   "number": 96,
+   "title": "Mle Kaburini, Yesu Mwokozi",
+   "englishTitle": "Low In The Grave He Lay",
+   "reference": "N.S. 176 L.S. 284 S.S. 152 R. 352",
+   "language": "sw",
+   "chorus": "Bwana! Amefufuka,\nKifo kimeshindwa kabisa!\nGizani mle alitoka chini,\nSasa atawala huko Mbinguni!\nYu hai! Yu hai!\nBwana Yesu yu hai!",
+   "verses": [
+    "Mle kaburini, Yesu Mwokozi!\nAlilazwa chini, Bwana wangu!",
+    "Aungoja huo, Yesu Mwokozi!\nMchana ujao, Bwana wangu!",
+    "Walinda kaburi, Yesu Mwokozi!\nBure ni muhuri, Bwana wangu!",
+    "Kifo kimeshindwa, Yesu Mwokozi!\nPingu zimevunjwa, Bwana wangu!"
+   ]
+  },
+  {
+   "number": 97,
+   "title": "Tazameni Huyo Ndiye",
+   "englishTitle": "Look Ye Saints, The Sight Is Glorious",
+   "reference": "N.S. 186 C.H. 129 S.S. 127 G.B. 175",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Tazameni Huyo ndiye,\nMwenye kushinda vita;\nHaya, tumsujudie;\nNyara anazileta;\nWatu wote msifuni,\nSasa yumo Kitini.",
+    "Msifuni malaika,\nMtukuzeni sana,\nWote waliookoka\nWatamsifu Bwana;\nWatu wote msifuni,\nSasa yumo Kitini.",
+    "Walimfanya dhihaka\nZamani wenye shari,\nKwao waliookoka\nNi Bwana wa fahari;\nWatu wote msifuni,\nSasa yumo Kitini.",
+    "Nyimbo nzuri, sikizeni,\nNi nyimbo za sifa kuu,\nZa Bwana Yesu Kitini\nKutawazwa, Yeye tu;\nWatu wote msifuni\nSasa yumo Kitini."
+   ]
+  },
+  {
+   "number": 98,
+   "title": "Huyo Ndiye! Anashuka",
+   "englishTitle": "Lo, He Comes With Clouds Descending",
+   "reference": "N.S. 41 C.H. 340*",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Huyo ndiye! Anashuka,\nAliyetufilia,\nWengi waliookoka,\nWakimfurahia,\nAleluya!\nYesu aturudia.",
+    "Sote tutamtazama,\nAmekaa Kitini,\nNao waliomchoma,\nKumkaza Mtini,\nNa kilio,\nWamuone enzini.",
+    "Alama za kifo chake\nHata sasa anazo\nNa waaminifu wake\nWapendezewa nazo.\nAlipata,\nKwetu alama hizo.",
+    "Wokovu utakiwao\nSasa wapatikana,\nNa watakatifu hao\nMbinguni wakutana\nKumlaki,\nNdiyo siku ya Bwana.",
+    "Wakusujudie wote\nMbele ya Kiti chako.\nZako, Bwana, nguvu zote\nItwae milki yako\nNjoo Bwana,\nSisi tu watu wako."
+   ]
+  },
+  {
+   "number": 99,
+   "title": "Maelfu Na Maelfu",
+   "englishTitle": "Ten Thousand Times Ten Thousand",
+   "reference": "N.S. 45 C.H. 142 S.S. 1024 R. 43",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Maelfu na maelfu\nWenye nguo bora!\nMasafu ya waongofu\nWenye na bendera!\nAmekwisha kamili\nVita vya Shetani\nFungueni lango hili;\nNjoni, ingieni!",
+    "Imbeni Aleluya,\nZipae Mbinguni!\nPigeni sana sauti\nKwa kutumaini!\nKwa hiyo viliumbwa\nNchi hata Mbingu\nDhiki za muda zikisha,\nAsifiwe Yesu.",
+    "Loo! Tukionana\nPwani ya ng'amboni!\nLoo! Tukishirikiana\nMilele Mbinguni!\nMidomo yote pia,\nHuko itaimba\nWajane kufufukiwa\nNa kila yatima!",
+    "Himiza enzi yako,\nUliyetufia\nUtimize watu wako,\nWakosaji pia,\nMpendwa wa taifa\nTwakutumaini!\nUzifunue ishara\nUrudi enzini!"
+   ]
+  },
+  {
+   "number": 100,
+   "title": "Tumrudie Bwana",
+   "englishTitle": null,
+   "reference": "H.C. 53 G.B. 288 S.S. 177",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mbona washangaa njiani?\nMbona warejea nyuma?\nWarudi tena gizani\nAlimokutoa Bwana?",
+    "Ni ya bure yote haya\nUliyofunzwa ya Mungu?\nNi bure amekufia\nBwana Yesu kwa uchungu?",
+    "Wamtia Kristo aibu\nNa maneno yake pia?\nSiku yaja ya hesabu,\nUtamjibuje Bwana?",
+    "Upandayo tena hayo\nHalafu utayavuna.\nRudi kwa Bwana upesi,\nMwombe akupokee tena."
+   ]
+  },
+  {
+   "number": 101,
+   "title": "Twonane Milele",
+   "englishTitle": "In The Sweet By-And-By",
+   "reference": "N.S. 192 C.H. 630 S.S. 964",
+   "language": "sw",
+   "chorus": "Twonane milele,\nTwonane bandarini kule;\nTwonane milele,\nTwonane bandarini kule.",
+   "verses": [
+    "Nyimbo na tuziimbe tena\nZa alivyotupenda mbele;\nKwa damu ya thamani sana!\nMbinguni hwonana milele.",
+    "Hupozwa kila aoshwaye\nKwa damu ya Kondoo yule;\nAtaishi afurahiye\nVya Yesu Mbinguni milele.",
+    "Hata sasa hufurahia\nTamu yake mapenzi yale,\nJe, kwake tukifikilia,\nKutofarakana milele?",
+    "Twende mbele kwa jina lake\nHata aje Mwokozi yule,\nAtatukaribisha kwake,\nTutawale naye milele.",
+    "Sauti zetu tuinue\nKumsifu Mwokozi yule,\nIli watu wote wajue\nWokovu u kwake milele."
+   ]
+  },
+  {
+   "number": 102,
+   "title": "Kazi Yangu Ikiisha",
+   "englishTitle": "When My Life Work Is Ended",
+   "reference": "N.K. 44 L.S. 276 S.S. 967",
+   "language": "sw",
+   "chorus": "Nitamjua, nitamjua, nikimwona uso kwa uso;\nNitamjua, nitamjua, kwa alama za misumari.",
+   "verses": [
+    "Kazi yangu ikiisha, nami nikiokoka;\nNa kuvaa kutokuharibika,\nNitamjua Mwokozi nifikapo ng'amboni;\nAtakuwa wa kwanza kunilaki.",
+    "Furaha nitapata nikiona makao\nBwana aliyoyatuandalia;\nNitamsifu Mwokozi kwa rehema na pendo\nVilivyonipa pahali Mbinguni.",
+    "Nao waliokufa katika Bwana Yesu,\nNitawaona tena huko juu;\nLakini nifikapo kwake huko Mbinguni,\nNataka kumwona Mwokozi kwanza.",
+    "Milangoni mwa mji Bwana atanipisha,\nPasipo machozi wala huzuni.\nNitauimba wimbo wa milele; lakini\nNataka kumwona Mwokozi kwanza."
+   ]
+  },
+  {
+   "number": 103,
+   "title": "Kaa Nami",
+   "englishTitle": "Abide With Me",
+   "reference": "N.S. 28 C.H. 210 H.C. 20 S.S. 297",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Kaa nami, ni usiku tena;\nUsiniache gizani, Bwana;\nMsaada wako haukomi;\nNili peke yangu, kaa nami.",
+    "Siku zetu hazikawi kwisha,\nSioni la kunifurahisha;\nHakuna ambacho hakikomi,\nUsiye na mwisho, kaa nami.",
+    "Nina haja nawe kila saa;\nSina mwingine wa kunifaa;\nMimi nitaongozwa na nani\nIla Wewe? Bwana, kaa nami.",
+    "Sichi neno uwapo karibu;\nNipatalo lote, si taabu;\nKifo na kaburi haviumi;\nNitashinda kwako, kaa nami.",
+    "Nilalapo nikuone wewe,\nGizani mote nimulikiwe;\nNuru za mbinguni hazikomi,\nSiku zangu zote kaa nami."
+   ]
+  },
+  {
+   "number": 104,
+   "title": "Twasoma Ni Njema Sana",
+   "englishTitle": "There Is A Better World They Say",
+   "reference": "N.S. 207 C.H. 276",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Twasoma, ni njema sana\nMbinguni, kwa Bwana;\nTwasoma, dhambi hapana,\nMbinguni, kwa Bwana;\nMalaika wema wako,\nVinanda vizuri viko,\nNa majumba tele yako,\nMbinguni kwa Bwana.",
+    "Siku zote ni mchana,\nNi nchi ya raha;\nWala machozi hapana,\nNi nchi ya raha;\nWalioko wauona\nUso wa Mwokozi, tena\nJua jingine hapana,\nNi nchi ya raha.",
+    "Nyama na vitu viovu\nHavimo kabisa;\nKifo nacho, na ubovu,\nHavimo kabisa.\nNi watakatifu wote,\nWameoshwa dhambi zote;\nWasiosafiwa wote\nHawamo kabisa.",
+    "Tuna dhambi pia sote,\nMwokozi akafa;\nKwake tutaoshwa zote,\nMwokozi akafa;\nKwake twapata wokovu,\nTutawona utukufu;\nMbinguni tutamsifu;\nMwokozi akafa.",
+    "Baba, mama, ndugu zetu,\nTwendeni kwa Bwana;\nHuku chini siko kwetu,\nTwendeni kwa Bwana;\nTusishikwe na dunia,\nNa dhambi kutulemea;\nTutupe vya chini pia,\nTwendeni kwa Bwana."
+   ]
+  },
+  {
+   "number": 105,
+   "title": "Kuwatafuta",
+   "englishTitle": "Seeking The Lost",
+   "reference": "N.K. 77 S.S. 817",
+   "language": "sw",
+   "chorus": "Nitakwenda, (kwenda), niwatafute\nWaongofu (wa Bwana) wageuke,\nWaingie (wote) katika zizi\nLa Mkombozi (wetu) Yesu Kristo.",
+   "verses": [
+    "Kuwatafuta wasioweza,\nKuomba wamrejee Yesu,\nKuwaambia maneno yake\n\"Njooni kwangu, nawapenda\".",
+    "Kuwatafuta wasioweza,\nWaonyeshwe Mwokozi wetu,\nKuwaongoza, wapate wote\nUzima ule wa milele.",
+    "Kazi hiyo nataka kufanya,\nLeo nimesikia mwito\nKuwainua waangukao,\nWaletwe kwake Yesu Njia."
+   ]
+  },
+  {
+   "number": 106,
+   "title": "Mungu Awe Nanyi Daima",
+   "englishTitle": "God Be With You Till We Meet Again",
+   "reference": "N.S. 529 C.H. 612 S.S. 298",
+   "language": "sw",
+   "chorus": "Hata twonane huko juu,\nHata twonane kwake kwema;\nHata twonane huko juu,\nMungu awe nanyi daima.",
+   "verses": [
+    "Mungu awe nanyi daima,\nHata twonane ya pili,\nAwachunge kwa fadhili,\nMungu awe nanyi daima.",
+    "Mungu awe nanyi daima;\nZiwafunike mbawaze,\nAwalishe, awakuze;\nMungu awe nanyi daima.",
+    "Mungu awe nanyi daima;\nKila wakati wa shani\nAwalinde hifadhini;\nMungu awe nanyi daima.",
+    "Mungu awe nanyi daima;\nAwabarikie sana,\nAwapasulie kina;\nMungu awe nanyi daima."
+   ]
+  },
+  {
+   "number": 107,
+   "title": "Ewe, Baba Wa Mbinguni",
+   "englishTitle": "For Weddings: Heavenly Father, Hear Our Prayer",
+   "reference": "N.S. 497 Tune: C.H. 486 S.S. 91",
+   "language": "sw",
+   "chorus": "Ee Mungu, bariki\nNdugu hawa wawili!\nEe Mungu, bariki\nNdugu hawa wawili!",
+   "verses": [
+    "Ewe, Baba wa Mbinguni,\nUsikie twombalo\nHapa chini duniani,\nNa uwe radhi nalo.",
+    "Watu hawa mbele zako,\nNa mbele ya kanisa;\nWatimize Neno lako\nWanakutana sasa.",
+    "Kama Yesu na kanisa,\nNi mmoja, na hivyo,\nWatu hawa wape sasa\nWawe mmoja vivyo.",
+    "Walinde, Bwana, daima,\nWabariki nyumbani,\nUwape nyingi salama\nHumu ulimwenguni.",
+    "Wabariki, ewe Bwana,\nWatu hawa wawili,\nWape upaji wa wana,\nWafurahishwe kweli.",
+    "Siku zao duniani\nZitakapopungua,\nWape kurithi Mbinguni\nMema ya kwendelea."
+   ]
+  },
+  {
+   "number": 108,
+   "title": "Twenenda Sayuni",
+   "englishTitle": "We're Marching To Zion",
+   "reference": "N.S. 514 C.H. 471 G.B. 31 T.S.S. 240 S.S. 823",
+   "language": "sw",
+   "chorus": "Twenenda Sayuni,\nMji mzuri Sayuni;\nTwenenda juu Sayuni\nNi masikani ya Mungu.",
+   "verses": [
+    "Mpendao Bwana\nIje raha yenu!\nImbeni nyimbo za raha\nWa ibada yenu.",
+    "Wasiimbe wao\nWasioamini,\nWatoto wa Mungu ndio\nWaimbao chini.",
+    "Twaona rohoni\nBaraka za Mungu,\nTusijafika Mbinguni\nKwenye utukufu.",
+    "Tutakapomwona\nMasumbuko basi,\nHuwa maji ya uzima,\nAnasa halisi.",
+    "Tupaaze sauti,\nNa fute machozi,\nTwenenda kwa Imanweli\nNaye ni Mwokozi."
+   ]
+  },
+  {
+   "number": 109,
+   "title": "Nitaimba Ya Yesu",
+   "englishTitle": "My Song Shall Be Of Jesus",
+   "reference": "N.S. 522 H.C. 96",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Nitaimba ya Yesu,\nKwa rehema zake,\nBaraka nyingi sana\nNimepata kwake;\nNitaimba ya Yesu,\nSadaka ya Mungu,\nAliimwaga damu\nUkombozi wangu.",
+    "Nitaimba ya Yesu\nHapa siku zote,\nNitakapokumbuka\nVyema vyake vyote;\nNitaimba ya Yesu\nHata mashakani,\nYeye atanilinda\nMwake ubavuni.",
+    "Nitaimba ya Yesu\nNiwapo njiani;\nTakaza mwendo, hata\nNifike Mbinguni;\nNikiisha ingia\nMlangoni mle,\nYesu nitamwimbia\nMbinguni milele."
+   ]
+  },
+  {
+   "number": 110,
+   "title": "Mapya Ni Mapenzi Hayo",
+   "englishTitle": "New Every Morning Is The Love",
+   "reference": "N.S. 5 C.H. 203 H.C. 5",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mapya ni mapenzi hayo,\nAsubuhi tuonayo,\nSaa za giza hulindwa\nKwa uzima kuamshwa.",
+    "Kila siku, mapya pia,\nRehema, wema, na afya,\nWokofu, na msamaha,\nMawazo mema, furaha.",
+    "Tukijitahidi leo\nNa mwendo utupasao,\nMungu atatuelekeza\nYatakayompendeza.",
+    "Mambo yetu ya dunia\nMungu atayang'aria,\nMatata ageuza\nYawe kwetu ya baraka.",
+    "Yaliyo madogo, haya\nMungu tukimfanyia,\nYatosha: tutafaidi\nHuvuta kwake zaidi.",
+    "Ewe Bwana, siku zote,\nTusaidie kwa yote:\nMwendo wetu wote vivyo,\nUwe kama tuombavyo.",
+    "Tulijue sana\nNeno lako, Bwana,\nHapa tukupende,\nKisha kwako twende."
+   ]
+  },
+  {
+   "number": 111,
+   "title": "Neno Lako, Bwana",
+   "englishTitle": "Lord, Thy Word Abideth",
+   "reference": "N.S. 231 H.C. 267 G.B. 584",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Neno lako, Bwana,\nNi imara sana;\nLilo latwongoza,\nLilo latufunza.",
+    "Adui wabaya\nWakikaribia,\nNeno lake Bwana\nNi ulinzi sana.",
+    "Siku za dhoruba\nSoma ukiomba;\nNeno lake Bwana\nMsaada sana.",
+    "Ukiliamini,\nHwenda na amani;\nUna na furaha;\nNeno ni silaha.",
+    "Ni furaha kweli,\nNa wingi wa mali,\nNeno lake Bwana\nKwa wasiokana.",
+    "Neno la rehema,\nTukali wazima;\nFaraja i papo,\nTufarikanapo."
+   ]
+  },
+  {
+   "number": 112,
+   "title": "Nilikupa Wewe",
+   "englishTitle": "I Gave My Life For Thee",
+   "reference": "N.S. 358 C.H. 405 H.C. 349 S.S. 621",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Nilikupa wewe\nDamu ya moyoni,\nIli wokolewe,\nWinuke ufuni:\nNimekunyimani?\nUmenipa nini?",
+    "Nilikupa miaka\nYangu duniani,\nUpate inuka,\nKuishi Mbinguni:\nNimekunyimani?\nUmenipa nini?",
+    "Niliacha nuru\nZa Baba, Mbinguni,\nKwingia taabu\nZa ulimwenguni:\nNimekunyimani?\nUmenipa nini?",
+    "Niliteswa sana,\nMateso kifoni,\nUsije yaona\nHayo ya motoni:\nNimekunyimani?\nUmenipa nini?",
+    "Nimekuletea\nHuku duniani\nUpendo na afya\nZatoka Mbinguni:\nNimekunyimani?\nUmenipa nini?",
+    "Nipe siku zako,\nUdumu mwangani;\nNa taabu yako,\nWingie rahani\nNafsi, pendo, mali,\nTwae Imanweli."
+   ]
+  },
+  {
+   "number": 113,
+   "title": "Ni Mfalme Wa Mapenzi",
+   "englishTitle": "The King Of Love My Shepherd Is",
+   "reference": "N.S. 440 C.H. 44 H.C. 451 G.B. 390",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Ni Mfalme wa mapenzi\nNdiye anichungaye,\nSipungukiwi, hawezi\nKunipoteza Yeye.",
+    "Kando ya maji mazima\nYeye huniongoza\nKatika malisho mema\nDaima hunilaza.",
+    "Mara nyingi hupotea\nKwa ukaidi wangu,\nNaye huniandamia,\nHunirudisha kwangu.",
+    "Uvulini mwa mauti,\nSichi hatari kamwe,\nWewe Bwana huniachi,\nMwokozi wangu Wewe.",
+    "Waniandikia meza\nNeema kwako tele.\nKwa Wewe, yote naweza,\nNa msalaba mbele.",
+    "Kamwe hautapungua\nUule wema wako;\nMwisho, atanichukua,\nJuu, niimbe kwako."
+   ]
+  },
+  {
+   "number": 114,
+   "title": "Bwana Mungu, Nashangaa Kabisa",
+   "englishTitle": "How Great Thou Art",
+   "reference": null,
+   "language": "sw",
+   "chorus": "Roho yangu na ikuimbie\nJinsi Wewe ulivyo Mkuu,\nRoho yangu na ikuimbie\nJinsi Wewe ulivyo Mkuu.",
+   "verses": [
+    "Bwana Mungu, nashangaa kabisa\nNikitazama kama vilivyo\nNyota, ngurumo, vitu vingi vyote\nViumbwavyo kwa uwezo wako.",
+    "Nikitembea pote duniani,\nNdege huimba, nawasikia,\nMilima hupendeza macho sana,\nUpepo nao nafurahia.",
+    "Nikikumbuka kama Wewe Mungu\nUlivyompeleka Mwanao\nAfe azichukue dhambi zetu,\nKuyatambua ni vigumu mno.",
+    "Yesu Mwokozi utakaporudi\nKunichukua kwenda Mbinguni,\nNitashukuru na kwimba milele\nWote wajue jinsi ulivyo."
+   ]
+  },
+  {
+   "number": 115,
+   "title": "Kilima Kando Ya Mji",
+   "englishTitle": "There Is A Green Hill Far Away",
+   "reference": "N.S. 165 C.H. 106 H.C. 483",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Kilima kando ya mji\nAlikufa Bwana;\nKuokoa wakosaji\nAkateswa sana.",
+    "Kabisa hayasemeki,\nMateso dhaifu:\nAlikufa Mwenye Haki\nTupate wokovu.",
+    "Alimwaga damu yake\nIli tuwe wema,\nTufae kukaa kwake\nMbinguni daima.",
+    "Hatuna mwenye imani\nAliye na haki,\nWa kutosha yetu deni,\nRafiki Yesu tu.",
+    "Alijua peke yake\nKufungua Mbingu\nUfunguo damu yake\nKondoo wa Mungu.",
+    "Aliyetupenda hivyo\nNasi tumpende,\nTukamtumai vivyo\nNa kazi tutende."
+   ]
+  },
+  {
+   "number": 116,
+   "title": "Bwana U Sehemu Yangu",
+   "englishTitle": "Thou My Everlasting Portion",
+   "reference": "N.S. 350 L.S. 215 S.S. 574",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Bwana, U sehemu yangu,\nRafiki yangu, Wewe;\nKatika safari yangu\nTatembea na Wewe;\nPamoja na Wewe,\nPamoja na Wewe,\nHeri nikute mashaka\nSawasawa na Wewe.",
+    "Mali hapa sikutaka\nIli niheshimiwe,\nNa yanikute mashaka\nSawasawa na Wewe.\nPamoja na Wewe,\nPamoja na Wewe,\nHeri nikute mashaka\nSawasawa na Wewe.",
+    "Niongoze safarini,\nMbele unichukue,\nMlangoni kwa Mbinguni\nNiingie na Wewe.\nPamoja na Wewe,\nPamoja na Wewe,\nMlangoni kwa Mbinguni\nNiingie na Wewe."
+   ]
+  },
+  {
+   "number": 117,
+   "title": "Tufani Inapovuma",
+   "englishTitle": "When The Storms Of Life Are Raging",
+   "reference": "N.S. 319 G.B. 320 S.S. 547",
+   "language": "sw",
+   "chorus": "Hunificha, hunificha\nAdui hatanipata,\nHunificha, hunificha,\nMkononi mwake.",
+   "verses": [
+    "Tufani inapovuma\nSana moyoni mwangu,\nHuona pa kujificha\nMkononi mwa Mungu.",
+    "Pengine kuna taabu\nYanisongeza kwake;\nNaijua si hasira,\nNi ya mapenzi yake.",
+    "Adui wakiniudhi\nNami nikisumbuka,\nMungu atavigeuza\nVyote viwe baraka.",
+    "Niishipo duniani\nNi tufani daima,\nAnilindapo rohoni\nNitakaa salama."
+   ]
+  },
+  {
+   "number": 118,
+   "title": "Ni Ujumbe Wa Bwana",
+   "englishTitle": "I've A Message From The Lord, Hallelujah",
+   "reference": "N.S. 146 S.S. 411 R. 98",
+   "language": "sw",
+   "chorus": "Tazama! Ishi sasa!\nKumtazama Yesu,\nAmenena mwenyewe, Aleluya!\nUtaishi ukitazama.",
+   "verses": [
+    "Ni ujumbe wa Bwana, Aleluya!\nWa maisha ya daima,\nAmenena mwenyewe, Aleluya!\nUtaishi ukitazama.",
+    "Ni ujumbe wa wema, Aleluya!\nNawe shika, rafiki yangu!\nNi habari ya raha, Aleluya!\nMwenye kuinena ni Mungu.",
+    "Uzima wa daima, Aleluya!\nKwake Yesu utauona.\nUkimtazama tu, Aleluya!\nWokovu u pweke wa Bwana."
+   ]
+  },
+  {
+   "number": 119,
+   "title": "Si Damu Ya Nyama",
+   "englishTitle": "Not All The Blood Of Beasts",
+   "reference": "C.H. 258 H.C. 245 S.S. 117",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Si damu ya nyama\nIliyomwagika\nIwezayo kuondoa\nDhambi za wakosa.",
+    "Yeye Bwana Yesu\nSadaka ya Mungu,\nMwenye damu ya thamani,\nNi Mwokozi kweli.",
+    "Kwa imani yangu,\nNamshika Yeye,\nNaziweka dhambi zangu\nJu' ya kichwa chake.",
+    "Mzigo wa dhambi\nSichukui tena,\nAmeuchukua Yeye,\nJuu ya msalaba.",
+    "Bwana Yesu ndiye\nMwokozi wa kweli,\nTumsifu siku zote,\nTwapata uhuru."
+   ]
+  },
+  {
+   "number": 120,
+   "title": "Enyi Wanadamu",
+   "englishTitle": "Souls Of Men, Why Will Ye Scatter?",
+   "reference": "N.S. 127 C.H. 335 H.C. 120 G.B. 94",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Enyi wanadamu mbona\nSana mwatanga-tanga,\nKama kondoo wanyonge,\nWasio na mchunga?\nYuko Mchunga Mmoja\nMwenye mapenzi mema;\nHaya kutaneni kwake,\nAtawachunga vyema.",
+    "Mungu tunamwona kuwa\nMwenye uwezo wote;\nNa nguvu zake zapita\nMawazo yetu yote:\nNi Baba, mapenzi yake\nNi makubwa hakika;\nHatuwezi kuyajua,\nNa hayana mpaka.",
+    "Rehema za Mungu nazo\nZina upana sana;\nKama huo wa bahari,\nMwisho wake hapana;\nHaki yake ina mema,\nKwa hayo twashukuru,\nKwetu uko msamaha,\nFuraha na uhuru.",
+    "Mapenzi yake mapana,\nSisi hatuna cheo\nCha kutosha, nao moyo\nUna wema upeo;\nUkombozi mwingi mno\nKatika damu yake;\nSote twapata furaha,\nKwa maumivu yake.",
+    "Yesu mkaribieni\nNjoni msife myoyo;\nNjoni kwake kwa imani,\nMema yake ni hayo;\nHeri tuwe kama wana\nTushike neno lake,\nDaima atatujaza\nTele furaha yake."
+   ]
+  },
+  {
+   "number": 121,
+   "title": "Liko Lango Moja Wazi",
+   "englishTitle": "The Gate Ajar For Me",
+   "reference": "C.H. 538 S.S. 372",
+   "language": "sw",
+   "chorus": "Lango ndiye Yesu Bwana\nWote waingie kwake,\nLango! Lango,\nLa Mbinguni ni wazi.",
+   "verses": [
+    "Liko lango moja wazi,\nNi lango la Mbinguni;\nNa wote waingiao\nWatapata nafasi.",
+    "Yesu ndiye lango hili,\nHata sasa ni wazi,\nKwa wakubwa na wadogo,\nTajiri na maskini.",
+    "Hili ni lango la raha,\nNi lango la rehema;\nKila mtu apitaye\nHana majonzi tena.",
+    "Tukipita lango hili\nTutatua mizigo\nTuliochukua kwanza,\nTutavikwa uzima.",
+    "Hima ndugu tuingie\nLango halijafungwa,\nLikifungwa mara moja\nHalitafunguliwa."
+   ]
+  },
+  {
+   "number": 122,
+   "title": "Bwana Yesu",
+   "englishTitle": null,
+   "reference": null,
+   "language": "sw",
+   "chorus": "Kumbe! Ni dhambi zangu zinazokuumiza.\nBwana wangu, Mungu wangu,\nMimi leo, naja kwako\nIli niziungame.",
+   "verses": [
+    "Bwana Yesu, Bwana Yesu,\nMbona unaumia? Unateseka sana\nKwa ajili ya kuomba,\nWaomba na jasho jingi likageuka damu.",
+    "Bwana Yesu, Bwana Yesu,\nMbona unaumia na mizigo mizito?\nUmejitwalia Wewe msalaba mabegani\nKwa ajili ya watu.",
+    "Bwana Yesu, Bwana Yesu,\nMbona unatukanwa, wawambwa kama mwizi;\nBila tusi ukalia, Baba wangu, wasamehe;\nChukua roho yangu.",
+    "Bwana Yesu, Bwana Yesu,\nMuda ulipofika, nchi ikawa giza,\nMbinguni pakatulia, angani pakawa kimya,\nWatu wakaogopa.",
+    "Bwana Yesu, Bwana Yesu,\nJinsi ulivyoumwa, ukamwomba Baba,\nLeo umeshinda kifo, sasa wapaa Mbinguni,\nNaimba, Haleluya."
+   ]
+  },
+  {
+   "number": 123,
+   "title": "Nimeketi Mimi Nili Kipofu",
+   "englishTitle": "Sitting By The Wayside",
+   "reference": "N.S. 152 S.S. 37",
+   "language": "sw",
+   "chorus": "Huruma hakuna aoneaye,\nGizani nangojea macho,\nSasa nitakase nikusihiye\nYesu, na dhambi zangu nzito.",
+   "verses": [
+    "Nimeketi mimi nili kipofu\nGizani nangojea macho;\nEwe Bwana Yesu mwenye wokovu,\nOndoa dhambi zangu nzito.",
+    "Tangu siku nyingi nimepofuka\nNatamani uso nikwone;\nEwe Bwana Yesu, mwenye baraka\nSema neno, basi, nipone.",
+    "Nimeketi mimi nili na giza,\nNami ya kutumai sina;\nIli nasikia kunong'oneza,\n\"Kwake Yesu kuna kupona.\""
+   ]
+  },
+  {
+   "number": 124,
+   "title": "Mungu Ulisema",
+   "englishTitle": "Thou Whose Almighty Word",
+   "reference": "N.S. 91 C.H.1 S.S.5 H.C. 131",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mungu ulisema,\nGiza ilikoma;\nTwashukuru!\nTwakusihi sote,\nDuniani mote\nNa kwa watu wote\nIwe nuru.",
+    "Yesu ulikuja,\nUlituletea\nNuru kuu;\nMacho kwa vipofu,\nMaisha kwa wafu;\nNasi twakusifu,\nTwakushukuru.",
+    "Roho kiongozi,\nRoho wa mapenzi\nTia nuru;\nMwovu hata sasa\nWatu huwatosa,\nTunakwomba hasa,\nIwe nuru.",
+    "Mungu wa Utatu\nMwanga wao watu,\nTuwe huru:\nTwende kote-kote\nWafundishwe wote,\nDuniani mote\nIwe nuru."
+   ]
+  },
+  {
+   "number": 125,
+   "title": "Ati Twonane Mtoni?",
+   "englishTitle": "Shall We Gather At The River?",
+   "reference": "N.S. 191 C.H. 633 S.S. 1000",
+   "language": "sw",
+   "chorus": "Naam, twonane mtoni!\nWatakatifu, kwenu ni mtoni!\nTutakutanika mtoni\nPenye kiti cha Mungu.",
+   "verses": [
+    "Ati twonane mtoni?\nMaji mazuri ya mbingu;\nYanatokea mwangani,\nPenye kiti cha Mungu.",
+    "Tukitembea mtoni\nNa Yesu Mchunga wetu\nDaima tu ibadani\nUsoni pake kwetu.",
+    "Kwang'ara sana mtoni\nCha Mwokozi ni kioo,\nMilele hatuachani\nTumsifu kwa nyimbo.",
+    "Si mbali sana mtoni,\nKaribu tutawasili,\nMara huwa furahani\nNa amani ya kweli."
+   ]
+  },
+  {
+   "number": 126,
+   "title": "Ni Mji Mzuri",
+   "englishTitle": "There Is A Happy Land",
+   "reference": "N.S. 195 H.C. 512",
+   "language": "sw",
+   "chorus": "Vumilia! Vumilia!\nKwetu Mbinguni na Bwana,\nVumilia!",
+   "verses": [
+    "Ni mji mzuri,\nMbali sana;\nWatu wanawiri\nKama jua;\nWaimba kwa tamu,\nTuna mwema Hakimu:\nSifa na idumu,\nKwake Bwana.",
+    "Ni mji mzuri\nTwende sote!\nUna na fahari\nMsikawe!\nRaha tutaona,\nDhambi hapana tena;\nHatutaachana\nSiku zote.",
+    "Ni mji mzuri;\nMacho yote\nHuko wanawiri\nKama pete;\nBaba tutamwona,\nTukifanywa tu wana;\nTumo kupendana\nNaye sote.",
+    "Ni mji mzuri;\nTusipotee\nNa tuwe tayari\nSimameni!\nTufanye bidii\nBwana kutumikia,\nHata tufaidi\nMji ule.",
+    "Moyoni una majonzi,\nNdiyo bonde-ya-machozi\nHima, tutaandamana\nKwetu Mbinguni na Bwana."
+   ]
+  },
+  {
+   "number": 127,
+   "title": "Bwana Yesu Atakuja",
+   "englishTitle": "Jesus, Our Blessed Lord, Will Come",
+   "reference": "N.S. 287 H.C. 300",
+   "language": "sw",
+   "chorus": "Vumilia! Vumilia!\nMwamini Mwokozi wako,\nBwana Yesu akulinda,\nVumilia!",
+   "verses": [
+    "Bwana Yesu atakuja,\nOmba, ukiwa na haja,\nMbinguni Mungu aliko,\nNawe utafika huko,",
+    "Ikikucheka dunia,\nMwovu atakuvizia,\nHataweza kukushinda,\nRoho yako, akupenda,",
+    "Na ukiwa hatarini,\nDhiki nyingi duniani,\nVyatupasa kuyakuta\nNa Bwana hakutuficha;",
+    "Adui wakikutana,\nNa ndugu wakikukana,\nZote, zote zitakwisha,\nMungu chini atashusha;"
+   ]
+  },
+  {
+   "number": 128,
+   "title": "Mmoja Apita Wote",
+   "englishTitle": "Oh, How He Loves",
+   "reference": "N.S. 339 H.C. 478 S.S. 65",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mmoja apita wote,\nAtupenda;\nZaidi ya ndugu wote,\nAtupenda;\nRafiki wa duniani\nWote hatuwaamini;\nYesu kwa kila zamani\nAtupenda.",
+    "Kumjua ni uzima\nAtupenda;\nJinsi ajaavyo wema\nAtupenda;\nYeye ametununua\nKwa damu aliyomwaga,\nDhambini kutuokoa,\nAtupenda.",
+    "Sasa tunaye Rafiki,\nAtupenda;\nHupenda kutubariki;\nAtupenda.\nTwapenda kumsikia,\nAtwita kukaribia,\nNasi tutamwamania\nAtupenda.",
+    "Husamehe dhambi zetu,\nAtupenda;\nHushinda adui zetu,\nAtupenda;\nAnatwonea huruma,\nHatupati ila mema,\nAnatwongoza salama\nAtupenda."
+   ]
+  },
+  {
+   "number": 129,
+   "title": "Karibu Na Wewe",
+   "englishTitle": "Nearer, My God, To Thee",
+   "reference": "N.S. 353 C.H. 369 S.S. 581",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Karibu na Wewe,\nMungu wangu;\nKaribu zaidi,\nBwana wangu.\nSiku zote niwe\nKaribu na Wewe,\nKaribu zaidi\nMungu wangu.",
+    "Mimi nasafiri\nDuniani,\nPa kupumzika\nSipaoni,\nNilalapo niwe\nKaribu na Wewe,\nKaribu zaidi\nMungu wangu.",
+    "Na kwa nguvu zangu\nNikusifu;\nMwamba, uwe maji\nYa wokovu;\nMashakani niwe\nKaribu na Wewe;\nKaribu zaidi\nMungu wangu.",
+    "Na nyumbani mwa juu,\nBaba yangu,\nZikikoma hapa\nSiku zangu,\nKwa furaha niwe\nPamoja na Wewe,\nKaribu kabisa\nMungu wangu."
+   ]
+  },
+  {
+   "number": 130,
+   "title": "Niongoze, Bwana Mungu",
+   "englishTitle": "Guide Me, O Thou Great Jehovah",
+   "reference": "N.S. 405 C.H. 340* or 400 H.C. 366 G.B. 608",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Niongoze, Bwana Mungu,\nNi msafiri chini;\nNi mnyonge, nguvu sina:\nNishike mkononi;\nU Mkate wa Mbinguni,\nNilishe siku zote.",
+    "Kijito cha maji mema\nKitokacho mwambani,\nNguzo yako, moto, wingu,\nYaongoza jangwani;\nNiokoe Mwenye nguvu;\nNguvu zangu na ngao.",
+    "Nikikaribia kufa,\nSichi neno lo lote,\nWewe kifo umeshinda\nZinawe nguvu zote,\nTutaimba sifa zako,\nKwako juu milele."
+   ]
+  },
+  {
+   "number": 131,
+   "title": "Piga Sana Vita Vyema",
+   "englishTitle": "Fight The Good Fight",
+   "reference": "N.S. 406 L.S. 302 G.B. 538",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Piga sana vita vyema\nKwa ushujaa daima,\nYesu ndiye nguvu zako,\nYesu ndiye kweli yako.",
+    "Kaza mwendo, ushindane\nAngaza macho, umwone\nYesu ndiye njia yako,\nNaye ndiye tuzo lako.",
+    "Tupa kizito, simama,\nTazama mbele, si nyuma;\nNi Yeye uzima wako,\nNaye ni kipendo chako.",
+    "Tangamka, uamini\nAkushika mikononi,\nHageuki, akupenda,\nKuwa naye una pia."
+   ]
+  },
+  {
+   "number": 132,
+   "title": "Sauti Sikilizeni",
+   "englishTitle": "Hark The Sound Of Holy Voices",
+   "reference": "N.S. 427 C.H. 34* or H.C. 427",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Sauti sikilizeni\nZa waimbao juu\n\"Aleluya, Aleluya,\nAleluya, Mkuu!\"\nWako makundi-makundi\nKama nyota wang'ara,\nKwa makuti ya mitende,\nNa meupe wamevaa.",
+    "Wazazi na manabii\nWafanyaji wa njia;\nMashahidi, waandishi,\nNao wafalme pia!\nMabikira, kina-mama,\nWajane wa kusali,\nWaimba wakikutana\n\"Msifu Imanweli\".",
+    "Watu toka huzunini\nWameosha na nguo,\nNi kwa damu yake Yesu;\nMaonjo, mbali nao!\nWalitekwa, wakikatwa\nHata kwa misumeno,\nKwao kifo na Shetani\nWalishindiwa mno.",
+    "Mungu mumo mwake Mungu,\nNuru mumu mwa nuru,\nKwa kufungamana mwako\nTutaishi mahuru;\nTujalize, Imanweli,\nKujaa kwako Wewe\nMungu Baba, Mungu Mwana,\nMungu Roho, tunawe."
+   ]
+  },
+  {
+   "number": 133,
+   "title": "Ni Wako Mungu!",
+   "englishTitle": "My God, I Am Thine",
+   "reference": "N.S. 521 S.S. 131 R. 36",
+   "language": "sw",
+   "chorus": "Aleluya enzi ndako;\nAleluya, Amin.\nAleluya, enzi ndako;\nRejea Yesu.",
+   "verses": [
+    "Ni wako Mungu!\nNi furaha kwangu,\nNi raha kumjua Mwokozi wangu.",
+    "Mwana wa Mungu\nNdiye fungu langu,\nNa moyo hufurahi kwa Yesu wangu.",
+    "Raha ya kweli\nIna jina hili,\nNa aliyeshika, ana Mbingu kweli.",
+    "Nimeingia\nMapendano haya,\nNimepata uzima na Mbingi pia.",
+    "Nilipo chini,\nNi mwako kazini,\nHata nije kwako uliko Mbinguni."
+   ]
+  },
+  {
+   "number": 134,
+   "title": "Juu Yake Langu Shaka",
+   "englishTitle": "All My Doubts I Give To Jesus",
+   "reference": "N.S. 299 S.S. 868 G.B. 276 C. & F. 485",
+   "language": "sw",
+   "chorus": "Natumai, natumai,\nYesu namuwekea tu;\nNatumai, natumai,\nNatumai kwake tu.",
+   "verses": [
+    "Juu yake langu shaka,\nYesu namuwekea,\nNami sitafedheheka\nNikimtegemea.",
+    "Juu yake dhambi zangu;\nAniosha kwa damu;\nNionekane kwa Mungu\nNisiye na laumu.",
+    "Juu yake yangu hofu;\nKwake nimetulia;\nSipotei kwa upofu\nNjia aning'azia.",
+    "Juu yake raha yangu;\nHumuangalia tu;\nMwenye kila ulimwengu\nAniruzuku na huu.",
+    "Juu yake, moyo wangu;\nHali yangu na mali;\nMimi wake, Yeye wangu\nTwapasana kamili."
+   ]
+  },
+  {
+   "number": 135,
+   "title": "Mapenzi Ya Milele",
+   "englishTitle": "Loved With Everlasting Love",
+   "reference": "N.S. 338 S.S. 852 G.B. 386 C. & F. 256",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mapenzi ya milele\nNdiyo yanipendayo;\nYalinipenda mbele\nSina fahamu nayo;\nSasa amani yake\nTele rohoni mwangu,\nNi mimi kuwa wake,\nNa Yeye kuwa wangu,\nNi mimi kuwa wake\nNa Yeye kuwa wangu.",
+    "Mbingu zinang'ara juu,\nNa nchi nayo vivyo;\nMacho ya dunia tu\nHayajaona hivyo;\nNyuni huimba sana,\nMaua yana rangi,\nNi kumjua Bwana\nNa pendo zake nyingi,\nNi kumjua Bwana\nNa pendo zake nyingi.",
+    "Mambo mengi maovu\nNayo yenye kutisha,\nSasa hayana nguvu,\nSi yenye kugutusha;\nNi mkononi mwake,\nNalindwa salamani,\nNinajua ni wake,\nNi wake mapenzini.\nNinajua ni wake,\nNi wake mapenzini.",
+    "Wake hata milele,\nSi kutengana tena;\nHunipa raha tele\nMoyoni mwangu, Bwana;\nHiyo nchi na mbingu\nZitatoweka zile,\nNi wake, Yeye wangu,\nMilele na milele.\nNi wake, Yeye wangu,\nMilele na milele."
+   ]
+  },
+  {
+   "number": 136,
+   "title": "Msifuni, Yesu Ndiye Mkombozi",
+   "englishTitle": "Praise Him! Praise Him!",
+   "reference": "N.S. 516 S.S. 208",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Msifuni, Yesu ndiye Mkombozi;\nImbeni ya pendo zake kuu,\nSujuduni, malaika mlioko,\nJina lake liwe na sifa kuu.\nKama vile mchunga achungavyo\nVivyo sisi kutwa atuchunga.\nMsifuni mlio wake watoto\nMsifuni aliye Mchunga.",
+    "Msifuni, Yesu ndiye Mkombozi;\nAkateswa tupate ongoka;\nNdiye Mwamba, Dhamana ya kuokoka;\nSujuduni kwake Muangikwa,\nYesu aliyeudhia na hamu\nKwa pendo za Baba yake Mungu.\nAliyefyolewa na kusulibiwa.\nMsifuni ndilo letu fungu.",
+    "Msifuni, Yesu ndiye Mkombozi;\nShindukeni, enyi malango juu;\nBwana Yesu tangu milele Mwokozi,\nMvikeni taji, ni yake tu.\nAtakuja kuitawala nchi,\nYesu, Mwombezi wetu wa Mungu.\nMsifuni, ni Mfalme wa salama;\nNdiye kweli Mwana wake Mungu."
+   ]
+  },
+  {
+   "number": 137,
+   "title": "Yesu Mponya",
+   "englishTitle": "Precious Saviour",
+   "reference": "S.S. 629",
+   "language": "sw",
+   "chorus": "Tumsifu huyo Yesu\nTumsifu milele,\nKwani Mponya mtakata,\nMwokozi wa wanyonge.",
+   "verses": [
+    "Yesu ndiye mganga wetu\nAponya wagonjwa wote;\nMganga wetu ni Yesu,\nAponyaye hasira.",
+    "Mganga wetu ni Yesu\nHuondoa matusi;\nMganga wetu ni Yesu,\nMwenye kuponya choyo.",
+    "Mganga wetu ni Yesu\nHuponya wivu wetu;\nYesu ndiye aponyaye\nKelele za nyumbani.",
+    "Mganga wetu ni Yesu\nMponya wa tamaa mbaya;\nMganga wetu ni Yesu\nUasherati hufuta.",
+    "Mganga wetu ni Yesu\nAponya kiu cha pombe,\nMganga wetu ni Yesu\nKila dhambi aponya."
+   ]
+  },
+  {
+   "number": 138,
+   "title": "Tukutendereza Yesu",
+   "englishTitle": "Precious Saviour (Luganda)",
+   "reference": "S.S. 629 R. 326",
+   "language": "lg",
+   "chorus": "Tukutendereza, Yesu,\nYesu Mwana gwendiga;\nOmusaigwo gunazi'za;\nNkwebaza, Mulokozi.",
+   "verses": [
+    "Yesu, Mulokozi wange:\nLero nze wuwo wenka;\nOmusaigwo gunazi'za,\nYesu Mwana gwendiga.",
+    "Eda nafuba bufubi\nOkufuna, emirembe;\nLero 'maliride dala\nOkweyabiza Yesu.",
+    "Nababuliranga bantu\nObulokozi bwona,\nObutali bwa kitundu\nObulamba obwobuwa.",
+    "Nategezanga ebya Yesu\nNobuvumu nesitya;\nEyanziya mu busibe\nNokuwonya eyamponya.",
+    "Nebaza eyanunula nze;\nEyamponya wa kisa!\nYesu ankuma ansanyusaera,\nBulijo yebazibwe."
+   ]
+  },
+  {
+   "number": 139,
+   "title": "Nuru Ya Rohoni",
+   "englishTitle": "Jesus, Gnadensonne",
+   "reference": "T.M.W. 182 P.B. I 353 R.L. 182 N.K. 137",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Nuru ya rohoni\nni Bwana Yesu.\nNakuomba sana\nniangazishe;\nukanitazame\nkwa huruma tu,\n/: Ukanitulize\nmimi maskini. :/",
+    "Futa dhambi zangu\nkwa damu yako.\nHasira ya Mungu\niniondoke.\nMachubuko yako,\nhata mateso,\n/: Niyawaze vema\nrohoni mwangu. :/",
+    "Nakutumaini\npeke yako tu,\nniwe mtumwa wako\npote nilipo,\nutanikubali,\nsina mashaka!\n/: Nitakushukuru\npasipo mwisho. :/"
+   ]
+  },
+  {
+   "number": 140,
+   "title": "Mahali Ni Pazuri",
+   "englishTitle": "Wie Lieblich Ist's Hienieden",
+   "reference": "T.M.W. 325 T.B. 70 P.B. II 415 N.K. 247",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Mahali ni pazuri\nndugu wanapokaa,\n/: wakipatana vema\nna wakipendana. :/",
+    "Kama umande mzuri\nunyweshavyo shamba,\n/: hivyo na Mungu wetu,\nabariki ndugu. :/",
+    "Upendano hujenga\nboma zuri kwao,\n/: wakae na amani\nwalioookoka. :/",
+    "Na ulimwengu wote\nwavutwa nuruni,\n/: halafu kundi moja\nna Mchunga mmoja tu. :/"
+   ]
+  },
+  {
+   "number": 141,
+   "title": "Pana Jito, Lina Maji Mazuri",
+   "englishTitle": "O Have You Heard Of A Stream",
+   "reference": "T.M.W. 378 T.L. 143 N.K. 287",
+   "language": "sw",
+   "chorus": "Ninakuita nawe njoo!\nUtafute jito hilo!\nMaji yake yapoza moyo;\nnawe yateke unywe.",
+   "verses": [
+    "Pana jito, lina maji mazuri,\nyaenda ulimwenguni.\nLametameta nalo linang'aa.\nWalijua jito hilo?",
+    "Wanywao maji haya wafurahi,\nwaimba kwa shangwe kubwa.\nMakosa na shida yanaondoshwa,\nwote waoshwa na Bwana.",
+    "Jito hilo latoa maji mengi\nmatamu yapendezayo;\nyaponya wagonjwa, yatia nguvu;\nuchafu watakasika.",
+    "Maji ya jito hilo ni uzima\nunaotoka kwa Yesu.\nDamu yake yenye kiasi kikuu\nimemwagwa tusafike."
+   ]
+  },
+  {
+   "number": 142,
+   "title": "Babangu Kule Mbinguni",
+   "englishTitle": "Mein Vater, Der Im Himmel Wohnt",
+   "reference": "T.M.W. 216 T.B. 25 N.K. 167",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Babangu kule mbinguni,\naliye juu pa malaika,\n/: aangalia njia zangu\nna kunilinda maisha. :/",
+    "Hata unywele kichwani\nhauanguki ovyo tu,\n/: na siri zote za moyoni\nzajulikana kwa Baba. :/",
+    "Zamani nisipojua,\namekwisha kuandika\n/: mkononi mwake jina langu;\nndio upendo wake mkuu. :/",
+    "Ee Baba yangu, u mwema,\nnami nataka kufanya\n/: kama malaika wafanyavyo\nmbinguni kwako milele! :/"
+   ]
+  },
+  {
+   "number": 143,
+   "title": "Nchi Nzuri Yametameta",
+   "englishTitle": "There's A Land That Is Fairer Than Day",
+   "reference": "T.M.W. 374 R.L. 559 S.S. 964 N.K. 283",
+   "language": "sw",
+   "chorus": "/: Si mbali, karibu,\ntutaimba na sisi huko! :/",
+   "verses": [
+    "Nchi nzuri yametameta,\nhuonekana kule mbali;\nnaye Yesu hutuongoza,\ntukafike na sisi huko.",
+    "Kule tutawaona wengi\nwapendwao na Yesu Bwana.\nTutashirikiana nao,\nitakuwa furaha kubwa.",
+    "Tutamwona na Bwana wetu,\nYesu Kristo Mwokozi wetu.\nTutashangilia daima;\ntuna hamu ya kwenda kwetu."
+   ]
+  },
+  {
+   "number": 144,
+   "title": "Mbele Ninaendelea",
+   "englishTitle": "I'm Pressing On The Upward Way",
+   "reference": "T.M.W. 405 N.I. 56 R. 797",
+   "language": "sw",
+   "chorus": "Ee Bwana, uniinue,\nkwa imani nisimame.\nNipande milima yote,\nEe Bwana, unipandishe.",
+   "verses": [
+    "Mbele ninaendelea,\nninazidi kutembea.\nMaombi uyasikie,\nEe Bwana, unipandishe.",
+    "Sina tamani nikae\nmahali pa shaka, kamwe;\nhapo wengi wanakaa.\nKuendelea naomba.",
+    "Nisikae duniani,\nasumbuapo Shetani.\nNatazamia mbinguni,\nnitafika na imani.",
+    "Nataka nipandishwe juu,\nzaidi yale mawingu.\nNitaomba nifikishwe,\nEe Bwana, unipandishe."
+   ]
+  },
+  {
+   "number": 145,
+   "title": "Ndoa Yetu Nzima",
+   "englishTitle": null,
+   "reference": "T.M.W. 193 P.B. I 335 N.K. 146",
+   "language": "sw",
+   "chorus": "/: Ndoa yetu,\nBwana,\nndiwe baraka! :/",
+   "verses": [
+    "Ndoa yetu nzima\nsimika, Yesu!\nUsiku na mchana\nuwepo kwetu.\nLeo tuna raha,\nwewe watupa.",
+    "Atoka kijana,\nataka mchumba.\nSiku zinapita\nza kupimana.\nLeo twapatana\npamoja kukaa.",
+    "Vyote hapa chini\nvinakaa muda,\nvyote vinaoza,\ntena vyachakaa.\nPendo la dunia\nnalo huchakaa.",
+    "Kaa kwetu, Bwana,\nKutukagua,\npendo letu sisi\nlisichakae;\nhivi na tukae\nna baraka tu.",
+    "Kana arusini\nulialikwa.\nWalivyoishiwa,\nukaongeza,\nnasi shida zetu\nutazishinda."
+   ]
+  },
+  {
+   "number": 146,
+   "title": "Neno La Mungu Takata",
+   "englishTitle": "Faith Of Our Fathers",
+   "reference": "T.M.W. 311 T.B. 43 S.B.H 516",
+   "language": "sw",
+   "chorus": "/: Twakushika siku zote\nmaishani na kufani. :/",
+   "verses": [
+    "Neno la Mungu takata\nlililotoka mbinguni,\nambalo moto na panga\nhaziwezi kulishinda.",
+    "Waliotutangulia,\nwaliokutegemea,\nwamekufia mashujaa;\nnasi tulio watoto,",
+    "Neno la Mungu takata,\ntukushuhudie nasi\nkwa neno tamu na tendo\nkunako wenzi au adui."
+   ]
+  },
+  {
+   "number": 147,
+   "title": "Tegemea Mpaka Kufa",
+   "englishTitle": null,
+   "reference": "T.M.W. 372 R.L. 123 N.K. 281",
+   "language": "sw",
+   "chorus": "Njoo upesi! Njoo upesi!\nFika kwa Bwana Yesu.",
+   "verses": [
+    "Tegemea mpaka kufa,\nutapata wokovu.\nBwana Yesu ni Mwokozi,\nyeye anakupenda.\nUje kwake, 'sikawie,\nyeye akuokoa.",
+    "Acha mambo ya dunia\nyakuhangaishayo.\nIko mali ya uzima,\nunaitiwa hiyo.\nMali hiyo ni uzima,\nutapewa na Bwana.",
+    "Wakatae, waepuke\nwanaokudanganya.\nNi wajinga, wakuponza,\nwakupoteza wewe;\nila wewe ukatae\nkuondoka kwa Yesu.",
+    "Ukijua jambo hilo,\nusipolifuata,\nkosa hilo kubwa sana,\nwapasiwa hukumu.\nVumilia, jizuie,\nutapata uzima.",
+    "Bwana Yesu amekwisha\nkukutengenezea\nkitu chema kwake Mungu,\nndiko unakokwenda.\nKile kitu upendacho,\nkule utakipewa."
+   ]
+  },
+  {
+   "number": 148,
+   "title": "Ondokeni! Tunaitwa",
+   "englishTitle": "Wachet Auf, Ruft Uns Die Stimme",
+   "reference": "T.M.W. 155 P.B. I 62 R.L. 599 N.K. 117",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Ondokeni! tunaitwa\nna walinzi wa juu mnarani.\nYerusalemu, amka wee!\nNi usiku wa manane,\nyuaja Bwana wa arusi,\nwanawali wako wapi?\nAmkeni upesi!\nKaziwasheni taa.\nHaleluya!\nFuateni arusini\nkwenda kumpokea Bwana!",
+    "Sayuni anasikia\nmoyo waruka kwa furaha,\nyu macho, anaondoka.\nMponya wake anashuka\nmbinguni mwenye utukufu,\naleta mwanga wa kweli;\ntaji yake yaja\nna Mwana wa Mungu.\nHosiana!\nTwafuata kwenye shangwe\ntukale karamu yake.",
+    "Waimbiwa nyimbo nzuri\nkwa misemo ya watu wote\nna ya malaika mbinguni.\nTukifika mjini kwako\nkwenye milango ya malulu,\ntutakuimbia nasi.\nFuraha kama hii\nhaijasikiwa\nduniani.\nNasi sasa tunaimba,\ntunakusifu, Ee Bwana."
+   ]
+  },
+  {
+   "number": 149,
+   "title": "Haya, Umati Wa Yesu",
+   "englishTitle": "Auf, Ihr Christen, Christi Glieder",
+   "reference": "T.M.W. 341 P.B. I 98 N.K. 263",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Haya, umati wa Yesu\nulioungwa naye!\nHaya, enendeni hima\nkatika vita kubwa!\nShetani tayari\nkupigana na sisi!",
+    "Tumfuate Yesu Kristo,\ntumwamini yeye tu.\nMwovu akituvizia,\nsisi hatuogopi.\nMajeshi ya mbingu\nni pamoja na sisi!",
+    "Tukikesha na kuomba\nYesu anavyotaka,\ntukishika Neno lake\nna tukimtegemea\nkwa nguvu hizi tu,\ntutaweza kushinda!",
+    "Sasa haya, wenzi wangu,\ntumfuate Yesu tu!\nSiku za maisha yetu,\ntuwe katika yeye.\nTuache dunia\nkuingia mbinguni!",
+    "Pale Mungu atawapa\ntaji walioshinda,\nwapate urithi wao\nnyumbani mwa milele.\nHayani! Tuimbe,\ntumsifu Bwana wetu!"
+   ]
+  },
+  {
+   "number": 150,
+   "title": "Haya, Ee Moyo Wangu",
+   "englishTitle": "Du Meine Seele, Singe",
+   "reference": "T.M.W. 257 S.B.H 176 P.B. II 388",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Haya, ee moyo wangu,\nimba kwa furaha.\nUmwimbie Muumbaji\nmbingu na dunia.\nAtukuzwaye pote,\numsifu na wewe\nkwa nguvu zako zote,\numri wako wote.",
+    "Mungu wake Yakobo\nndiye Mungu wetu.\nUkimchagua yeye,\nuna fungu jema;\nunacho kitu chema;\numepata mali,\nmoyo utakung'aa\nshida zitakwisha.",
+    "Ni mwenye nguvu nyingi,\nhana amshindaye.\nKwa hekima aumba,\nvyote ni ajabu:\nMisitu na mabonde,\nmilima, mashamba,\nvilivyo baharini,\nwanyama porini.",
+    "Ana mizungu mingi,\nkuponya wanawe.\nAnawapa riziki,\nhata siku za njaa.\nWenye chakula haba\nwanenepa miili;\nhata waliofungwa\nanawafungua.",
+    "Mashangilio yote\nhayamtoshi yeye.\nNi mwema peke yake,\nnami ni vumbi tu!\nAnanihurumia\nkwa kuwa ni wake;\nkwa hiyo nalikuza\njina lake pote."
+   ]
+  },
+  {
+   "number": 151,
+   "title": "Usiku Mtakatifu",
+   "englishTitle": "Stille Nacht, Heilige Nacht",
+   "reference": "T.M.W. 19 P.B. I 229 S.B.H 16 L.B.W 65 N.K. 17",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Usiku mtakatifu!\nWengine walala,\nwakeshao ni Yosefu tu\nna Maria waliomlinda\nYesu, mwana mzuri,\nYesu, mwana mzuri.",
+    "Usiku mtakatifu!\nWachunga wapewa\nhabari nzuri na malaika,\nzienezwe popote sasa:\nYesu Mponya kaja,\nYesu Mponya kaja.",
+    "Usiku mtakatifu!\nSiku ya furaha\nimetuangaza Kimungu.\nTumeupewa ukombozi:\nKristo amefika,\nKristo amefika."
+   ]
+  },
+  {
+   "number": 152,
+   "title": "Uliyesulibishwa",
+   "englishTitle": null,
+   "reference": "T.M.W. 85 M.H. I 70 A.H 96 N.K. 66",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Uliyesulibishwa,\nMtakatifu Bwanangu,\nuwe ngao shidani,\nuniombee mimi.\nUliyesulibishwa,\nMtakatifu Bwanangu!",
+    "Wongofu sina hata,\nniondolee makosa.\nMwovu akinishtaki,\nnasumbuka rohoni.\nWongofu sina hata,\nniondolee makosa.",
+    "Wewe tu nipokee,\nnakukimbilia wee.\nHata nifanye bidii,\nnikatoe machozi:\nWewe tu nipokee,\nnakukimbilia wee.",
+    "Uwe ngao shidani,\nniombee na mimi!\nHapa nikiumizwa,\nsaa ya mwisho ikija:\nUwe ngao shidani,\nniombee na mimi!"
+   ]
+  },
+  {
+   "number": 153,
+   "title": "Nimepita Ulimwengu",
+   "englishTitle": "Ich Bin Durch Die Welt Gegangen",
+   "reference": "T.M.W. 171 T.B. 60 R.L. 141 N.K. 129",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Nimepita ulimwengu.\nUlimwengu ni mzuri,\nlakini natamani\nulimwengu mwingine.",
+    "Nimeona watu wengi,\nhutafuta daima;\nmaisha yao yote\nndiyo taabu na shida.",
+    "Imebaki hali njema\nya furaha ya roho:\nHubirini pote pote\ntaabu itatulia.",
+    "Msalabani pa Golgotha,\njerahani mwa Yesu\nni mahali penye raha\nkwao wote kabisa."
+   ]
+  },
+  {
+   "number": 154,
+   "title": "Bariki Yote Yawe Mema",
+   "englishTitle": null,
+   "reference": "T.M.W. 198 T.M. 95",
+   "language": "sw",
+   "chorus": "Kaa kwetu, Bwana, bariki.\nUamini, wee ee ndugu,\nkweli yake Kristo.\nJaa utukufu wa Bwana\nsiku zako zote.",
+   "verses": [
+    "Bariki yote yawe mema,\nyote yawe mbaraka.\nWatu wa nchi za dunia,\nuwajaze utukufu.",
+    "Nyumba za wote zibariki\nkwa jina lako takata.\nUjaze utukufu wako\nnchi zote za dunia.",
+    "Nyosha mkono ubariki\nwaliojiunga nawe:\nWakupokee maishani,\nwatunzwe nawe milele.",
+    "Bwana, yatunze mambo yote\nyaliyo mazuri kwako.\nUwape wote wakuombao,\nwafanikishe maisha."
+   ]
+  },
+  {
+   "number": 155,
+   "title": "Hapana Rafiki Kama Yesu",
+   "englishTitle": "There's Not A Friend Like Jesus",
+   "reference": "T.M.W. 398 N.I. 113",
+   "language": "sw",
+   "chorus": "Yesu ajua shida zetu,\naweza kutuongoza.\nHapana rafiki kama Yesu,\nyu pekee, yu pekee.",
+   "verses": [
+    "Hapana rafiki kama Yesu,\nyu pekee, yu pekee.\nHapana mpozi kama Yesu,\nyu pekee, yu pekee.",
+    "Yeye anaye sifa, ni Yesu,\nyu pekee, yu pekee.\nNdiye aliye mnyenyekevu,\nyu pekee, yu pekee.",
+    "Yesu pamoja nasi daima,\nyu pekee, yu pekee.\nKwa usiku aleta salama,\nyu pekee, yu pekee.",
+    "Kulinda Yesu yu mwaminifu,\nyu pekee, yu pekee.\nAtawakubali wahalifu,\nyu pekee, yu pekee.",
+    "Alipelekwa awe Mwokozi,\nyu pekee, yu pekee.\nAnatutayarishia enzi,\nyu pekee, yu pekee."
+   ]
+  },
+  {
+   "number": 156,
+   "title": "Bwana Yesu Yuko Wapi",
+   "englishTitle": "Wo Ist Jesus, Mein Verlangen",
+   "reference": "T.M.W. 283 M.H. 151 N.K. 217",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Bwana Yesu yuko wapi,\nmpenzi wangu rafiki?\nNjia gani amekwenda?\nNitamwonaje mimi?\nRoho yangu yajutishwa\nna dhambi na huzuni.\nYesu, mpenzi wangu mwema,\nnamtafuta kwa bidii.",
+    "Ninapaza sauti yangu,\nnalia: Wapi Yesu?\nNdani mwangu sina raha\nmpaka nimwone Yesu.\nNingekuwa na mabawa,\nningeruka upesi\nmilimani, mabondeni,\nkumtafuta Bwanangu.",
+    "Aondoa shida zangu,\nmaharibifu yote.\nNikiona taabu mimi,\nanituliza yeye.\nNitafanya bidii sana\nkumtafuta popote;\nsitachoka kutembea\nmchana hata usiku.",
+    "Bwana Yesu nitokee,\nroho inakuita.\nNiondoe na maovu,\nYesu Mwokozi wangu.\nUtulize hamu yangu,\nkaa kwangu daima.\nNikupende sana wewe,\nniwe wako milele."
+   ]
+  },
+  {
+   "number": 157,
+   "title": "Kijito Cha Utakaso",
+   "englishTitle": "O, Now I See The Cleansing",
+   "reference": "N.I. 182 R. 144",
+   "language": "sw",
+   "chorus": "Kijito cha utakaso,\nnizame kuoshwa humo.\nNamsifu Bwana kwa hiyo;\nnimepata utakaso.",
+   "verses": [
+    "Kijito cha utakaso\nni damu ya Yesu,\nBwana anao uwezo\nkunipa wokovu.",
+    "Viumbe vipya naona;\ndamu ina nguvu,\nimeharibu uovu\nuliodhulumu.",
+    "Naondoka kutembea\nnuruni mwa mbingi,\nna moyo safi kabisa\nkumpendeza Mungu.",
+    "Ni neema ya ajabu\nkupakwa na damu;\nna Bwana Yesu kumjua,\nYesu wa Msalaba."
+   ]
+  },
+  {
+   "number": 158,
+   "title": "Aniongozapo Pote",
+   "englishTitle": "Where He May Lead Me",
+   "reference": "N.I. 78 R. 871",
+   "language": "sw",
+   "chorus": "Nitaongozwa na Bwana\nusiku kucha na mchana,\nYesu, rafiki wa heri;\nninakumbuka Kalvari.",
+   "verses": [
+    "Aniongozapo pote,\nnimwandame siku zote.\nKwa ajili yangu mimi\naliuawa Kalvari.",
+    "Lanitosha Neno lake,\nnishikwe na mkono wake.\nMapenzi yake ni heri,\nyalitimizwa Kalvari.",
+    "Nitaendelea mbele\npamoja naye milele.\nPendo lake ni hiari,\nBwana Yesu wa Kalvari."
+   ]
+  },
+  {
+   "number": 159,
+   "title": "Ushirika Mkuu, Furaha Yangu",
+   "englishTitle": "What A Fellowship!",
+   "reference": "N.I. 73 R. 377",
+   "language": "sw",
+   "chorus": "Raha, raha,\nnina raha na salama;\nraha, raha,\nkwa kumtegemea Yesu.",
+   "verses": [
+    "Ushirika mkuu, furaha yangu,\nkumtegemea Bwana Yesu.\nNina baraka, amani pia,\nkumtegemea Bwana Yesu.",
+    "Ni halisi kutembea naye,\nkwa kumtegemea Yesu.\nNaona nuru njiani mwangu,\nkumtegemea Bwana Yesu.",
+    "Sioni shaka wala hasara,\nkumtegemea Bwana Yesu.\nNina amani kwake Mwokozi,\nkumtegemea Bwana Yesu.",
+    "Unanipenda sana,\nwakaa pamoja nami,\nwanikaribisha.\nUnanifurahisha\nkwa wema wako mwingi,\nsababu hii nakusifu.",
+    "Maisha yanapita,\nupesi ni safari\nya kwenda mbinguni.\nUnifundishe, Bwana,\nkuelekea kwako:\nPazuri ni mbinguni tu."
+   ]
+  },
+  {
+   "number": 160,
+   "title": "Jioni Moyo Wangu",
+   "englishTitle": "Nun Sich Der Tag Geendet",
+   "reference": "T.M.W. 223 P.B. I 44 N.K. 173",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Jioni moyo wangu\nwakutafuta, Bwana,\nna kukushukuru.\nUnikazie macho\nyenye baraka nyingi,\nung'aze mwili na roho.",
+    "Natumaini tena\nrehema yako Baba\nhata usiku huu.\nFukuza majaribu\nna hila ya Shetani,\nukiwa karibu yangu."
+   ]
+  },
+  {
+   "number": 161,
+   "title": "Usiku Uingiapo",
+   "englishTitle": "Ich Singe Dir Mit Hertz Und Mund",
+   "reference": "T.M.W. 229 P.B. I 168 R.L. 32 N.K. 180",
+   "language": "sw",
+   "chorus": null,
+   "verses": [
+    "Usiku uingiapo,\numwaze Mungu Mkuu\naendeshaye dunia\nkwa mwendo mtulivu.",
+    "Kwa nini wahangaika\nusiku na mchana?\nUmtwishe huzuni yako\naliyekuumba.",
+    "Kwake haujapunguka\nuwezo na msaada.\nAtatimiza yote\naliyoyaanza.",
+    "Ukamwachie kutenda\natakalo kwako!\nKwa hiyo ulale raha\nna kufurahiwa."
+   ]
+  }
+ ]
+}

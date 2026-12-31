@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "home": {
+    "toolbar_title": "Hymn Songs",
+    "hero_title": "Toleo Jipya",
+    "hero_sub": "Version 2.7 • 1,700+ Songs • Offline",
+    "welcome": "Welcome! Choose the Song Books Below:",
+    "btn_bible": "Download the Bible",
+    "btn_fav": "Favorites"
+  },
+  "books": [
+    {
+      "id": "english",
+      "title": "English Hymns",
+      "count": 389,
+      "songsVersion": 1,
+      "songsFile": "songs/english.json",
+      "description": "This book called {title} has {count} songs, which you can use to sing and magnify our God through Jesus Christ."
+    },
+    {
+      "id": "tenzi",
+      "title": "Tenzi za Rohoni",
+      "count": 161,
+      "songsVersion": 1,
+      "songsFile": "songs/tenzi.json",
+      "description": "This book called {title} has {count} songs, which you can use to sing and magnify our God through Jesus Christ."
+    },
+    {
+      "id": "mwimbieni",
+      "title": "Mwimbieni Bwana",
+      "count": 440,
+      "songsVersion": 1,
+      "songsFile": "songs/mwimbieni.json",
+      "description": "This book called {title} has {count} songs, which you can use to sing and magnify our God through Jesus Christ."
+    },
+    {
+      "id": "injili",
+      "title": "Nyimbo za Injili",
+      "count": 213,
+      "songsVersion": 1,
+      "songsFile": "songs/injili.json",
+      "description": "This book called {title} has {count} songs, which you can use to sing and magnify our God through Jesus Christ."
+    },
+    {
+      "id": "wokovu",
+      "title": "Nyimbo za Wokovu",
+      "count": 336,
+      "songsVersion": 1,
+      "songsFile": "songs/wokovu.json",
+      "description": "This book called {title} has {count} songs, which you can use to sing and magnify our God through Jesus Christ."
+    },
+    {
+      "id": "sifa",
+      "title": "Nyimbo za Sifa",
+      "count": 170,
+      "songsVersion": 1,
+      "songsFile": "songs/sifa.json",
+      "description": "This book called {title} has {count} songs, which you can use to sing and magnify our God through Jesus Christ."
+    }
+  ],
+  "notice": {
+    "id": "",
+    "title": "Notice",
+    "message": "",
+    "active": false
+  }
+}
