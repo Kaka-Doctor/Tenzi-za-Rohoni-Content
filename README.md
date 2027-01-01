@@ -13,6 +13,14 @@ The app downloads:
 - `content/config.json`
 - `content/songs/<book>.json` (only when that book's `songsVersion` is raised)
 
+> **IMPORTANT - editing a lyrics file alone does nothing.** After changing
+> `content/songs/<book>.json` you MUST also open `content/config.json`, find
+> that book's entry and increase its `songsVersion` (for example `1` → `2`, next
+> time `2` → `3`). The app only downloads the lyrics file when the version in
+> `config.json` is higher than the version already on the phone. Changes to
+> `config.json` itself (home texts, book titles/counts/descriptions, notice) do
+> not need a version bump.
+
 After editing, the change reaches users the next time the app refreshes
 (automatic when the home screen opens, or **Settings → Content updates →
 Check for updates**). GitHub's raw-content cache may take a few minutes to
